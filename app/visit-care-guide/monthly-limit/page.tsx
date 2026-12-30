@@ -3,6 +3,7 @@ import TopAd from "../../components/ads/top-ad";
 import MiddleAd from "../../components/ads/middle-ad";
 import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
+import GuideLinks from "../../components/guide-links";
 import { pageSeo } from "@/lib/seo";
 
 export const metadata = pageSeo({ path: "/visit-care-guide/monthly-limit" });
@@ -199,6 +200,10 @@ export default function VisitCareMonthlyLimitPage() {
               <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 등급과 이용 절차를 확인하세요.</p>
             </Link>
           </div>
+        </section>
+
+        <section className="mt-5">
+          <GuideLinks heading="함께 보면 좋은 실무 가이드" />
         </section>
       </section>
     </main>
