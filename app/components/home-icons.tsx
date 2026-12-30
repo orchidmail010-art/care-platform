@@ -179,3 +179,12 @@ export function IconCheck(props: IconProps) {
     </IconBase>
   );
 }
+
+/** 반짝임 (배지 아이콘) */
+export function IconSparkle(props: IconProps) {
+  return (
+    <IconBase {...props}>
+      <path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.1 2.1M15.6 15.6l2.1 2.1M17.7 6.3l-2.1 2.1M8.4 15.6l-2.1 2.1" />
+    </IconBase>
+  );
+}

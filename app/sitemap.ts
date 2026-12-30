@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/family-care-guide/dementia",
     "/family-care-guide/reviews",
     "/family-care-guide/salary",
+    "/grade-check",
     "/long-term-care",
     "/long-term-care/apply",
     "/long-term-care/benefits",

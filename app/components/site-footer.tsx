@@ -36,6 +36,10 @@ export default function SiteFooter() {
           돌봄닥의 안내와 계산 결과는 참고용입니다. 실제 급여·본인부담금·이용 기준은 국민건강보험공단 고시와 관할 기관의 안내를 기준으로 확인해 주세요.
         </p>
 
+        <p className="text-xs leading-5 text-slate-500">
+          국민건강보험공단 공식 사이트가 아닌 민간 안내 서비스입니다.
+        </p>
+
         <div className="flex flex-col gap-2 border-t border-slate-100 pt-4 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <nav aria-label="사이트 정책" className="flex flex-wrap gap-x-4 gap-y-1 font-medium text-slate-600">
             {policyLinks.map((link) => (
