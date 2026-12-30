@@ -34,14 +34,29 @@ export default function CopaymentCalculatorInfoPage() {
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
           <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">계산기 안내</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">본인부담금 계산 안내</h1>
-          <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">본인부담금 계산기의 안내 페이지입니다. 실제 계산기는 준비 중이며, 여기서는 계산 방식과 확인 방법을 안내합니다.</p>
+          <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">통합 본인부담금 계산기는 준비 중입니다. 지금은 이미 작동 중인 방문요양·가족요양 계산기를 아래 버튼에서 바로 이용하실 수 있습니다.</p>
+
+          <div className="mt-6 grid gap-3 sm:grid-cols-2">
+            <Link
+              href="/visit-care-calculator"
+              className="rounded-xl bg-blue-700 px-4 py-3 text-center text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:px-5 sm:py-4 sm:text-base"
+            >
+              방문요양 본인부담금 계산기 바로가기
+            </Link>
+            <Link
+              href="/family-care-calculator"
+              className="rounded-xl border border-blue-700 bg-white px-4 py-3 text-center text-sm font-semibold text-blue-800 transition hover:bg-blue-50 sm:px-5 sm:py-4 sm:text-base"
+            >
+              가족요양 급여 계산기 바로가기
+            </Link>
+          </div>
         </div>
 
         <TopAd />
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">본인부담금 기본 안내</h2>
-          <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">본인부담금은 서비스 단가와 이용 시간, 이용자의 감면 여부에 따라 달라집니다. 계산기 출시 전까지는 아래 정보를 참고하세요.</p>
+          <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">본인부담금은 서비스 단가와 이용 시간, 이용자의 감면 여부에 따라 달라집니다. 방문요양·가족요양 계산기는 위의 버튼에서 바로 이용하실 수 있으며, 그 밖의 계산 방식은 아래 안내를 참고하세요.</p>
         </article>
 
         <MiddleAd />

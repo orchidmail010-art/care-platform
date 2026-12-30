@@ -1,6 +1,10 @@
 import Link from "next/link";
 import SiteHeader from "../components/site-header";
 import AdLayout, { MiddleAd, BottomAd } from "../components/ad-layout";
+import EbookPromo from "../components/ebook-promo";
+import { pageSeo } from "@/lib/seo";
+
+export const metadata = pageSeo({ path: "/visit-care-guide" });
 
 export default function VisitCareGuidePage() {
   return (
@@ -173,6 +177,10 @@ export default function VisitCareGuidePage() {
                 </Link>
               </div>
             </article>
+          </section>
+
+          <section className="mt-5">
+            <EbookPromo showGuideLink={false} />
           </section>
         </AdLayout>
       </section>

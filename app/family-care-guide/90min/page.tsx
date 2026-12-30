@@ -3,6 +3,9 @@ import TopAd from "../../components/ads/top-ad";
 import MiddleAd from "../../components/ads/middle-ad";
 import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
+import { pageSeo } from "@/lib/seo";
+
+export const metadata = pageSeo({ path: "/family-care-guide/90min" });
 
 export default function FamilyCareGuide90MinPage() {
   return (

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
+import SiteFooter from "./components/site-footer";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,9 +15,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://dolbomdoc.com"),
   title: "돌봄닥 | 국민돌봄 복지플랫폼",
   description:
     "장기요양보험, 가족요양, 방문요양, 요양보호사 정보와 본인부담금 계산기를 제공하는 복지 플랫폼",
+  alternates: {
+    canonical: "/",
+  },
   verification: {
     google: "MkN3p9FLXRrDKlczpdcsYgXqPiBt6HVDh-dRGWGCYUo",
   },
@@ -40,6 +45,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );
