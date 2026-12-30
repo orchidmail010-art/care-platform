@@ -22,25 +22,49 @@ const highlights = [
 type EbookPromoProps = {
   /** Hide the guide button when the section is already shown on the guide page. */
   showGuideLink?: boolean;
+  /** "teal" matches the redesigned home page; "blue" is the default used on older pages. */
+  variant?: "teal" | "blue";
 };
 
-export default function EbookPromo({ showGuideLink = true }: EbookPromoProps) {
+export default function EbookPromo({ showGuideLink = true, variant = "blue" }: EbookPromoProps) {
+  const isTeal = variant === "teal";
+
+  const cardClass = isTeal
+    ? "rounded-3xl border border-teal-100 bg-gradient-to-br from-white via-white to-teal-50/70 p-5 shadow-sm sm:p-8"
+    : "rounded-2xl border border-blue-100 bg-white p-5 shadow-sm sm:p-6";
+  const guideBadgeClass = isTeal
+    ? "inline-flex rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700"
+    : "inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700";
+  const soonBadgeClass = isTeal
+    ? "inline-flex rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800"
+    : "inline-flex rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700";
+  const itemClass = isTeal
+    ? "rounded-2xl border border-stone-200/80 bg-[#FAF9F6] p-4"
+    : "rounded-xl border border-slate-200 bg-slate-50 p-4";
+  const primaryButtonClass = isTeal
+    ? "inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:text-base"
+    : "inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:text-base";
+  const secondaryButtonClass = isTeal
+    ? "inline-flex w-full items-center justify-center rounded-xl border border-teal-700/30 bg-white px-4 py-3 text-sm font-semibold text-teal-800 transition hover:bg-teal-50 sm:w-auto sm:px-5 sm:text-base"
+    : "inline-flex w-full items-center justify-center rounded-xl border border-blue-700 bg-white px-4 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-50 sm:w-auto sm:px-5 sm:text-base";
+  const secondaryNoShadowClass = isTeal
+    ? "inline-flex w-full items-center justify-center rounded-xl border border-teal-700/30 bg-white px-4 py-3 text-sm font-semibold text-teal-800 shadow-sm transition hover:bg-teal-50 sm:w-auto sm:px-5 sm:text-base"
+    : "inline-flex w-full items-center justify-center rounded-xl border border-blue-700 bg-white px-4 py-3 text-sm font-semibold text-blue-800 shadow-sm transition hover:bg-blue-50 sm:w-auto sm:px-5 sm:text-base";
+
   return (
-    <section
-      aria-labelledby="ebook-promo-title"
-      className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm sm:p-6"
-    >
+    <section aria-labelledby="ebook-promo-title" className={cardClass}>
       <div className="flex flex-wrap items-center gap-2">
-        <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">실무 가이드</p>
-        <p className="inline-flex rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
-          출간 준비 중 · 곧 공개
-        </p>
+        <p className={guideBadgeClass}>실무 가이드</p>
+        <p className={soonBadgeClass}>출간 준비 중 · 곧 공개</p>
       </div>
 
-      <h2 id="ebook-promo-title" className="mt-3 text-lg font-bold leading-snug text-slate-900 sm:text-xl">
+      <h2
+        id="ebook-promo-title"
+        className="mt-3 text-lg font-bold leading-snug text-stone-900 [word-break:keep-all] sm:text-xl"
+      >
         2027년 방문요양 신입 사회복지사 실무 체크리스트 전자책
       </h2>
-      <p className="mt-3 text-sm leading-6 text-slate-700 sm:text-base">
+      <p className="mt-3 text-sm leading-7 text-stone-700 [word-break:keep-all] sm:text-base">
         방문요양 현장에서 4년간 일해 온 사회복지사가 실제 업무 순서대로 정리한 &lsquo;신입 방문요양 사회복지사 1년 업무·서류
         체크리스트&rsquo;입니다. 욕구사정, 급여제공계획서·변경 사유서, 총평(종합의견), 환수·평가 불인정처럼 처음에는 어디서부터
         손대야 할지 막막한 부분을 한 권으로 묶었습니다. 크몽 등록 전이며, 출간되면 이곳에서 안내합니다.
@@ -48,36 +72,26 @@ export default function EbookPromo({ showGuideLink = true }: EbookPromoProps) {
 
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
         {highlights.map((item) => (
-          <div key={item.title} className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <h3 className="text-base font-semibold text-slate-900">{item.title}</h3>
-            <p className="mt-2 text-sm leading-6 text-slate-700">{item.description}</p>
+          <div key={item.title} className={itemClass}>
+            <h3 className="text-base font-semibold text-stone-900">{item.title}</h3>
+            <p className="mt-2 text-sm leading-6 text-stone-700">{item.description}</p>
           </div>
         ))}
       </div>
 
       <div className="mt-5 flex flex-col gap-2 sm:flex-row">
         {showGuideLink ? (
-          <Link
-            href="/visit-care-guide"
-            className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:text-base"
-          >
+          <Link href="/visit-care-guide" className={primaryButtonClass}>
             방문요양 안내 보기
           </Link>
         ) : null}
         <Link
           href="/visit-care-calculator"
-          className={`inline-flex w-full items-center justify-center rounded-xl px-4 py-3 text-sm font-semibold shadow-sm transition sm:w-auto sm:px-5 sm:text-base ${
-            showGuideLink
-              ? "border border-blue-700 bg-white text-blue-800 hover:bg-blue-50"
-              : "bg-blue-700 text-white hover:bg-blue-800"
-          }`}
+          className={showGuideLink ? secondaryButtonClass : primaryButtonClass}
         >
           방문요양 계산기
         </Link>
-        <Link
-          href="/family-care-calculator"
-          className="inline-flex w-full items-center justify-center rounded-xl border border-blue-700 bg-white px-4 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-50 sm:w-auto sm:px-5 sm:text-base"
-        >
+        <Link href="/family-care-calculator" className={secondaryNoShadowClass}>
           가족요양 계산기
         </Link>
       </div>

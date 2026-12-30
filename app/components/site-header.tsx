@@ -130,20 +130,20 @@ function NavDropdown({ item }: { item: NavItem }) {
       onMouseLeave={() => setIsOpen(false)}
     >
       {/* Desktop Menu Button */}
-      <button className="flex items-center gap-1 hover:text-slate-900">
+      <button className="flex items-center gap-1 transition-colors hover:text-teal-700">
         <span>{item.label}</span>
         <ChevronDownIcon isOpen={isOpen} />
       </button>
 
       {/* Desktop Dropdown */}
       <div className="absolute left-0 top-full z-50 hidden pt-2 group-hover:block">
-  <div className="min-w-[180px] overflow-hidden rounded-lg border border-slate-200 bg-white shadow-lg">
+  <div className="min-w-[180px] overflow-hidden rounded-xl border border-stone-200 bg-white shadow-lg">
     {item.submenu.map((subitem, idx) => (
       <Link
         key={subitem.label}
         href={subitem.href}
-        className={`block px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-900 ${
-          idx !== item.submenu.length - 1 ? "border-b border-slate-100" : ""
+        className={`block px-4 py-2 text-sm font-medium text-stone-700 hover:bg-teal-50/60 hover:text-teal-800 ${
+          idx !== item.submenu.length - 1 ? "border-b border-stone-100" : ""
         }`}
       >
         {subitem.label}
@@ -183,23 +183,23 @@ function MobileNav({ items }: { items: NavItem[] }) {
   return (
     <nav className="flex flex-col gap-1 sm:hidden">
       {items.map((item) => (
-        <div key={item.label} className="border-b border-slate-100 last:border-b-0">
+        <div key={item.label} className="border-b border-stone-100 last:border-b-0">
           <button
             onClick={() =>
               setOpenMenu(openMenu === item.label ? null : item.label)
             }
-            className="flex w-full items-center justify-between px-3 py-2 text-xs font-medium text-slate-600 hover:text-slate-900"
+            className="flex w-full items-center justify-between px-3 py-2 text-xs font-medium text-stone-600 hover:text-teal-700"
           >
             <span>{item.label}</span>
             <ChevronDownIcon isOpen={openMenu === item.label} />
           </button>
           {openMenu === item.label && (
-            <div className="flex flex-col bg-slate-50">
+            <div className="flex flex-col bg-stone-50">
               {item.submenu.map((subitem) => (
                 <Link
                   key={subitem.label}
                   href={subitem.href}
-                  className="px-6 py-2 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                  className="px-6 py-2 text-xs font-medium text-stone-600 hover:bg-teal-50 hover:text-teal-800"
                   onClick={() => setOpenMenu(null)}
                 >
                   {subitem.label}
@@ -215,25 +215,43 @@ function MobileNav({ items }: { items: NavItem[] }) {
 
 export default function SiteHeader() {
   return (
-    <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-stone-200/80 bg-white/90 backdrop-blur">
       <div className="mx-auto flex w-full max-w-5xl flex-col gap-3 px-4 py-3 sm:px-6">
         <div className="flex items-center justify-between">
           <Link
             href="/"
-            className="flex flex-col leading-tight text-slate-900"
+            className="flex items-center gap-2.5 leading-tight text-stone-900"
           >
-            <span className="text-sm font-bold tracking-tight sm:text-base">
-              돌봄닥
+            <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0F766E] text-white shadow-sm">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth={1.75}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+                className="h-5 w-5"
+              >
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" />
+              </svg>
             </span>
+            <span className="flex flex-col">
+              <span className="text-sm font-bold tracking-tight sm:text-base">
+                돌봄닥
+              </span>
 
-            <span className="text-[11px] font-medium text-slate-500 sm:text-xs">
-              국민돌봄 복지플랫폼
+              <span className="text-[11px] font-medium text-stone-500 sm:text-xs">
+                국민돌봄 복지플랫폼
+              </span>
             </span>
           </Link>
         </div>
 
         {/* Desktop Navigation */}
-        <nav className="hidden flex-wrap items-center gap-x-4 gap-y-2 text-xs font-medium text-slate-600 sm:gap-x-5 sm:flex sm:text-sm">
+        <nav className="hidden flex-wrap items-center gap-x-4 gap-y-2 text-xs font-medium text-stone-600 sm:gap-x-5 sm:flex sm:text-sm">
           {navItems.map((item) => (
             <NavDropdown key={item.label} item={item} />
           ))}
