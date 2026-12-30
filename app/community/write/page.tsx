@@ -2,18 +2,8 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function WriteGuidePage() {
-  const tips = [
-    { t: "개인정보 주의", d: "실명, 주민등록번호, 연락처 등 민감정보는 공유하지 마세요." },
-    { t: "허위·비방 금지", d: "타인에 대한 비방이나 허위사실 작성은 금지됩니다." },
-    { t: "광고 및 스팸 금지", d: "상업적 광고나 스팸성 글은 허용되지 않습니다." },
-    { t: "저장 기능 없음", d: "현재는 실제 글 저장 기능이 없으며, 작성 후 게시되지 않습니다." },
-  ];
-
   return (
     <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
@@ -29,8 +19,6 @@ export default function WriteGuidePage() {
             <Link href="/community/reviews" className="rounded-md bg-[#0F766E] px-4 py-2 text-sm font-medium text-white hover:bg-[#115E59]">후기게시판 안내</Link>
           </div>
         </div>
-
-        <TopAd />
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">개인정보 주의</h2>
@@ -52,14 +40,10 @@ export default function WriteGuidePage() {
           </ul>
         </article>
 
-        <MiddleAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">저장 및 게시 안내</h2>
           <p className="mt-3">현재 이 서비스는 게시글 저장 기능을 제공하지 않습니다. 실제 게시 기능은 준비 중이며, 이 페이지는 작성 가이드입니다.</p>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>

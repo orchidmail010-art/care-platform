@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function SeoulRegionPage() {
   const faqs = [
@@ -37,14 +34,10 @@ export default function SeoulRegionPage() {
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">서울 지역의 장기요양·방문요양 관련 일반 안내입니다. 정책과 세부 절차는 관할 기관에서 최종 확인하시기 바랍니다.</p>
         </div>
 
-        <TopAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">지역 서비스 개요</h2>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">지역별로 제공되는 서비스와 지원 범위가 다를 수 있습니다. 서비스 신청 전에 관할 복지센터에서 최신 정보를 확인하세요.</p>
         </article>
-
-        <MiddleAd />
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
@@ -60,8 +53,6 @@ export default function SeoulRegionPage() {
             ))}
           </div>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>

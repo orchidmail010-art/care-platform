@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/support-benefits/faq" });
+export const metadata = pageSeo({
+  path: "/support-benefits/faq",
+  title: "지원금·감면 자주 묻는 질문 | 감면 대상과 신청 방법",
+  description:
+    "장기요양 본인부담금 감면과 지자체 지원금, 신청서류에 대해 자주 묻는 질문을 한곳에 정리했습니다.",
+});
 
 export default function SupportBenefitsFaqPage() {
   return (

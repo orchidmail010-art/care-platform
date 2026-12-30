@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/family-care-guide/90min" });
+export const metadata = pageSeo({
+  path: "/family-care-guide/90min",
+  title: "가족요양 90분 인정 기준 안내 | 조건과 급여 차이",
+  description:
+    "가족요양 90분형이 적용되는 인정 조건과 60분형과의 차이, 치매·동거 가족 기준, 실제 이용 시 주의사항을 정리했습니다.",
+});
 
 export default function FamilyCareGuide90MinPage() {
   return (

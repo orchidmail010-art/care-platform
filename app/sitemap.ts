@@ -7,11 +7,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/privacy",
     "/terms",
-    // "준비 중" 페이지(noindex)는 색인 대상에서 제외합니다:
-    // /calculators/copayment, /community/jobs, /community/questions, /community/reviews, /community/write
-    "/calculators/monthly-limit",
-    "/calculators/reduction",
-    "/calculators/salary",
+    // noindex 페이지는 색인 대상에서 제외합니다:
+    // "준비 중": /calculators/copayment, /community/jobs, /community/questions, /community/reviews, /community/write
+    // 얇은·복붙 안내 페이지: /calculators/salary, /calculators/reduction, /calculators/monthly-limit,
+    // /regions/seoul, /regions/incheon, /regions/busan, /regions/daegu,
+    // /resources/templates, /resources/forms, /resources/documents
     "/caregiver-info",
     "/caregiver-info/certificate",
     "/caregiver-info/exam",
@@ -38,13 +38,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/long-term-care/copayment",
     "/long-term-care/faq",
     "/long-term-care/grade",
-    "/regions/busan",
-    "/regions/daegu",
-    "/regions/incheon",
-    "/regions/seoul",
-    "/resources/documents",
-    "/resources/forms",
-    "/resources/templates",
     "/social-worker-info",
     "/social-worker-info/certificate",
     "/social-worker-info/faq",

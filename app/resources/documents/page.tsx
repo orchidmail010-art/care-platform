@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function DocumentsResourcePage() {
   const faqs = [
@@ -42,8 +39,6 @@ export default function DocumentsResourcePage() {
           </div>
         </div>
 
-        <TopAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">1. 공단서류 기본 안내</h2>
           <p className="mt-3">공단에서 요구하는 기본 서류와 확인 절차에 대한 안내입니다. 제출 전에 최근 양식을 확인하세요.</p>
@@ -69,8 +64,6 @@ export default function DocumentsResourcePage() {
           <p className="mt-3">각 서류의 목적과 제출 시 유의사항을 초보자도 이해하기 쉽게 설명합니다. 기관에 따라 요구 항목이 상이하므로 최종 확인이 필요합니다.</p>
         </article>
 
-        <MiddleAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
           <div className="mt-4 space-y-3">
@@ -85,8 +78,6 @@ export default function DocumentsResourcePage() {
             ))}
           </div>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>

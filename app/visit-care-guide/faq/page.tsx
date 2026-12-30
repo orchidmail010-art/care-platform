@@ -1,11 +1,14 @@
 import Link from "next/link";
 import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/visit-care-guide/faq" });
+export const metadata = pageSeo({
+  path: "/visit-care-guide/faq",
+  title: "방문요양 자주 묻는 질문 | 이용 방법·본인부담금·한도",
+  description:
+    "방문요양 이용 방법과 본인부담금, 등급별 한도, 감면 신청 등 자주 묻는 질문을 모아 답변했습니다.",
+});
 
 export default function VisitCareFaqPage() {
   const faqs = [

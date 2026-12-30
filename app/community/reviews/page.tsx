@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function ReviewsPage() {
   const examples = [
@@ -30,8 +27,6 @@ export default function ReviewsPage() {
           </div>
         </div>
 
-        <TopAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">후기 예시 주제</h2>
           <div className="mt-4 grid gap-3">
@@ -44,14 +39,10 @@ export default function ReviewsPage() {
           </div>
         </article>
 
-        <MiddleAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">게시판 준비 안내</h2>
           <p className="mt-3">게시판은 준비 단계입니다. 실제 게시 및 저장 기능은 제공하지 않으며, 안내와 예시 중심으로 구성되어 있습니다.</p>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>

@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/caregiver-info/jobs" });
+export const metadata = pageSeo({
+  path: "/caregiver-info/jobs",
+  title: "요양보호사 취업정보 | 취업 가능한 기관과 근무 형태",
+  description:
+    "요양보호사가 일할 수 있는 요양원·재가기관 등 취업처와 방문요양·시설근무의 차이, 초보자를 위한 취업 팁을 정리했습니다.",
+});
 
 export default function CaregiverJobsPage() {
   const faqs = [

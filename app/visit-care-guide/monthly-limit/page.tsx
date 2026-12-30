@@ -6,7 +6,12 @@ import SiteHeader from "../../components/site-header";
 import GuideLinks from "../../components/guide-links";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/visit-care-guide/monthly-limit" });
+export const metadata = pageSeo({
+  path: "/visit-care-guide/monthly-limit",
+  title: "방문요양 월한도액 안내 | 등급별 차이와 초과 비용",
+  description:
+    "방문요양 월한도액의 의미와 등급별 차이, 한도 초과 시 발생하는 비용, 본인부담금과의 관계를 정리했습니다.",
+});
 
 export default function VisitCareMonthlyLimitPage() {
   return (

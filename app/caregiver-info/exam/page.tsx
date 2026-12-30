@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/caregiver-info/exam" });
+export const metadata = pageSeo({
+  path: "/caregiver-info/exam",
+  title: "요양보호사 시험 일정·응시 방법 | 상시 CBT 시험 안내",
+  description:
+    "상시 CBT 방식으로 시행되는 요양보호사 자격시험의 응시 절차, 시험센터 일정과 좌석 확인, 시험 준비 방법을 정리했습니다.",
+});
 
 export default function CaregiverExamPage() {
   const faqs = [

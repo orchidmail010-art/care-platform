@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/caregiver-info/reality" });
+export const metadata = pageSeo({
+  path: "/caregiver-info/reality",
+  title: "요양보호사 현실 후기 | 힘든 점과 보람, 급여 이야기",
+  description:
+    "현장에서 일하는 요양보호사들의 실제 경험담을 통해 힘든 점과 보람, 급여 현실, 장점을 솔직하게 정리했습니다.",
+});
 
 export default function CaregiverRealityPage() {
   const faqs = [

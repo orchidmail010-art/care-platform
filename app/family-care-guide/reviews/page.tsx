@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/family-care-guide/reviews" });
+export const metadata = pageSeo({
+  path: "/family-care-guide/reviews",
+  title: "가족요양 실제 후기 | 힘든 점과 만족한 점",
+  description:
+    "가족요양을 실제로 이용한 가족들의 경험과 힘들었던 점, 만족했던 점, 급여 관련 이야기와 주의사항을 모았습니다.",
+});
 
 export default function FamilyCareGuideReviewsPage() {
   return (

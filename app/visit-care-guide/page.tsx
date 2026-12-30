@@ -5,7 +5,12 @@ import EbookPromo from "../components/ebook-promo";
 import GuideLinks from "../components/guide-links";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/visit-care-guide" });
+export const metadata = pageSeo({
+  path: "/visit-care-guide",
+  title: "방문요양 제도 안내 | 등급별 이용 기준과 본인부담금",
+  description:
+    "방문요양이란 무엇인지와 장기요양 등급별 이용 기준, 이용시간별 수가, 본인부담금 계산 방법과 이용 시 주의사항을 정리했습니다.",
+});
 
 export default function VisitCareGuidePage() {
   return (

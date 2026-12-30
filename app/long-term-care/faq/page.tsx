@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/long-term-care/faq" });
+export const metadata = pageSeo({
+  path: "/long-term-care/faq",
+  title: "장기요양 자주 묻는 질문 | 급여액 계산과 이용 안내",
+  description:
+    "장기요양 급여액 계산 방법과 신청·이용 과정에서 자주 묻는 질문을 모아 답변했습니다.",
+});
 
 export default function LongTermCareFaqPage() {
   const faqs = [

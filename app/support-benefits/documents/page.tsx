@@ -1,11 +1,15 @@
 import Link from "next/link";
 import TopAd from "../../components/ads/top-ad";
 import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/support-benefits/documents" });
+export const metadata = pageSeo({
+  path: "/support-benefits/documents",
+  title: "장기요양 감면·지원금 신청서류 안내 | 준비 체크리스트",
+  description:
+    "장기요양 본인부담금 감면과 지자체 지원금 신청에 필요한 기본 서류, 가족 대리 신청 시 확인사항과 준비 체크리스트를 정리했습니다.",
+});
 
 export default function SupportBenefitsDocumentsPage() {
   return (

@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/caregiver-info/faq" });
+export const metadata = pageSeo({
+  path: "/caregiver-info/faq",
+  title: "요양보호사 자주 묻는 질문 | 자격·근무·급여 FAQ",
+  description:
+    "요양보호사 자격증 취득과 일에 대해 자주 묻는 질문을 모아 답변했습니다. 역할과 기본 정보는 관련 안내 페이지에서 확인할 수 있습니다.",
+});
 
 export default function CaregiverFaqPage() {
   const faqs = [

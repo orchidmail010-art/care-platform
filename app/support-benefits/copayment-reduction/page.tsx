@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/support-benefits/copayment-reduction" });
+export const metadata = pageSeo({
+  path: "/support-benefits/copayment-reduction",
+  title: "장기요양 본인부담금 감면 안내 | 감면 대상과 확인 방법",
+  description:
+    "장기요양 본인부담금 감면 제도의 대상과 일반·감경 대상 차이, 기초생활수급자·차상위계층 기준, 감면 여부 확인 방법을 안내합니다.",
+});
 
 export default function CopaymentReductionPage() {
   return (

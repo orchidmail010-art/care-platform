@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/long-term-care/grade" });
+export const metadata = pageSeo({
+  path: "/long-term-care/grade",
+  title: "장기요양 1~5등급·인지지원등급 안내 | 등급별 차이",
+  description:
+    "장기요양 1등급부터 5등급, 인지지원등급의 상태 기준과 등급별 차이, 등급에 따라 이용할 수 있는 서비스를 정리했습니다.",
+});
 
 export default function LongTermCareGradePage() {
   const faqs = [

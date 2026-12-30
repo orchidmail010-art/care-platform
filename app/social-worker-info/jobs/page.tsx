@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/social-worker-info/jobs" });
+export const metadata = pageSeo({
+  path: "/social-worker-info/jobs",
+  title: "사회복지사 취업 가이드 | 취업 기관과 실제 업무",
+  description:
+    "사회복지사가 일할 수 있는 기관과 실제 업무, 급여 수준, 취업 준비 팁을 정리했습니다.",
+});
 
 export default function SocialWorkerJobsPage() {
   const faqs = [

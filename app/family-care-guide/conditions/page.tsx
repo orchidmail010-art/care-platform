@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/family-care-guide/conditions" });
+export const metadata = pageSeo({
+  path: "/family-care-guide/conditions",
+  title: "가족요양 조건 총정리 | 등급·자격증·가족관계 기준",
+  description:
+    "가족요양을 이용하기 위한 장기요양등급 보유, 요양보호사 자격증, 가족관계와 동거·돌봄 제공 기준을 항목별로 정리했습니다.",
+});
 
 export default function FamilyCareGuideConditionsPage() {
   return (

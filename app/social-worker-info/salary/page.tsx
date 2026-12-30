@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/social-worker-info/salary" });
+export const metadata = pageSeo({
+  path: "/social-worker-info/salary",
+  title: "사회복지사 급여 가이드 | 초봉·경력별·기관별 차이",
+  description:
+    "사회복지사 초봉과 경력별 급여, 기관 유형별 차이, 실제 사례를 정리했습니다.",
+});
 
 export default function SocialWorkerSalaryPage() {
   const faqs = [

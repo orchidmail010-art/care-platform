@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/family-care-guide/salary" });
+export const metadata = pageSeo({
+  path: "/family-care-guide/salary",
+  title: "가족요양 월급 기준 | 60분·90분 급여와 지급 방식",
+  description:
+    "가족요양 월급이 어떻게 산정되는지 60분과 90분 기준 급여, 실제 지급 방식, 본인부담금과의 관계를 정리했습니다.",
+});
 
 export default function FamilyCareGuideSalaryPage() {
   return (

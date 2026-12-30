@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/social-worker-info/certificate" });
+export const metadata = pageSeo({
+  path: "/social-worker-info/certificate",
+  title: "사회복지사 자격증 취득 가이드 | 1급·2급과 실습",
+  description:
+    "사회복지사 1급·2급 자격증의 종류와 취득 방법, 실습 과정, 자격 취득 후 취업 연결까지 정리했습니다.",
+});
 
 export default function SocialWorkerCertificatePage() {
   const faqs = [

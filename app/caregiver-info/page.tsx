@@ -5,7 +5,12 @@ import BottomAd from "../components/ads/bottom-ad";
 import SiteHeader from "../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/caregiver-info" });
+export const metadata = pageSeo({
+  path: "/caregiver-info",
+  title: "요양보호사 정보 | 자격증 조건·교육시간·취업·월급 총정리 | 돌봄닥",
+  description:
+    "요양보호사가 하는 일과 자격증 취득 조건, 교육시간과 교육기관, 취업 분야, 월급 현실, 가족요양과의 관계까지 요양보호사 정보를 한 페이지에 정리했습니다.",
+});
 
 export default function CaregiverInfoPage() {
   return (

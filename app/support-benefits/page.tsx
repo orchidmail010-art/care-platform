@@ -3,7 +3,12 @@ import SiteHeader from "../components/site-header";
 import AdLayout, { MiddleAd, BottomAd } from "../components/ad-layout";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/support-benefits" });
+export const metadata = pageSeo({
+  path: "/support-benefits",
+  title: "지원금·감면 제도 안내 | 장기요양 본인부담금 경감",
+  description:
+    "장기요양 본인부담금을 줄일 수 있는 감면 제도와 지자체 지원금, 감면 대상 기준과 신청 전 확인 서류를 정리했습니다.",
+});
 
 export default function SupportBenefitsPage() {
   return (
