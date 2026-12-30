@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/long-term-care/apply" });
+export const metadata = pageSeo({
+  path: "/long-term-care/apply",
+  title: "장기요양 신청방법 | 신청 절차와 준비서류",
+  description:
+    "장기요양 신청 대상과 국민건강보험공단 신청 절차, 인정조사와 등급판정 과정, 조사 일정과 결과 확인까지 순서대로 안내합니다.",
+});
 
 export default function LongTermCareApplyPage() {
   return (

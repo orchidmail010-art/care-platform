@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/caregiver-info/certificate" });
+export const metadata = pageSeo({
+  path: "/caregiver-info/certificate",
+  title: "요양보호사 자격증 취득 조건 | 교육 과정·시험·비용 안내",
+  description:
+    "요양보호사 자격증을 취득하는 방법과 국가 지정 교육기관 등록, 교육 과정 이수, 국가시험 합격, 비용까지 단계별로 정리했습니다.",
+});
 
 export default function CaregiverCertificatePage() {
   const faqs = [

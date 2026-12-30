@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/family-care-guide/60min" });
+export const metadata = pageSeo({
+  path: "/family-care-guide/60min",
+  title: "가족요양 60분 기준 안내 | 인정 경우와 90분과의 차이",
+  description:
+    "가족요양 60분 기준의 의미와 적용되는 경우, 90분 기준과의 차이, 가족요양 인정 조건과 급여 계산 시 주의사항을 안내합니다.",
+});
 
 export default function FamilyCareGuide60MinPage() {
   return (

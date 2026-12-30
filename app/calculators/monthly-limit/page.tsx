@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function MonthlyLimitInfoPage() {
   const faqs = [
@@ -34,17 +31,34 @@ export default function MonthlyLimitInfoPage() {
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
           <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">계산기 안내</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">월 한도액 안내</h1>
-          <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">등급별 월 한도액과 산정 기준에 대한 안내입니다. 실제 한도 확인은 담당 기관에서 권장합니다.</p>
-        </div>
+          <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">등급별 월 한도액과 산정 기준에 대한 안내입니다. 실제 한도 확인은 담당 기관에서 권장합니다. 아래 버튼에서 지금 바로 이용할 수 있는 도구로 이동할 수 있습니다.</p>
 
-        <TopAd />
+          <div className="mt-6 grid gap-3 sm:grid-cols-3">
+            <Link
+              href="/visit-care-calculator"
+              className="rounded-xl bg-[#0F766E] px-4 py-3 text-center text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:px-5 sm:py-4 sm:text-base"
+            >
+              방문요양 계산기
+            </Link>
+            <Link
+              href="/family-care-calculator"
+              className="rounded-xl border border-[#0F766E] bg-white px-4 py-3 text-center text-sm font-semibold text-[#115E59] transition hover:bg-[#E6F4F1] sm:px-5 sm:py-4 sm:text-base"
+            >
+              가족요양 계산기
+            </Link>
+            <Link
+              href="/grade-check"
+              className="rounded-xl border border-[#0F766E] bg-white px-4 py-3 text-center text-sm font-semibold text-[#115E59] transition hover:bg-[#E6F4F1] sm:px-5 sm:py-4 sm:text-base"
+            >
+              등급 간편 자가진단
+            </Link>
+          </div>
+        </div>
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">월 한도액 기본 안내</h2>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">월 한도액은 등급별 급여 기준에 따라 산정됩니다. 복합 서비스 이용자나 감면 대상자는 별도 기준이 적용될 수 있습니다.</p>
         </article>
-
-        <MiddleAd />
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
@@ -60,8 +74,6 @@ export default function MonthlyLimitInfoPage() {
             ))}
           </div>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 링크</h2>

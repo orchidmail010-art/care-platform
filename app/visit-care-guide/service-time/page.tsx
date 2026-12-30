@@ -1,11 +1,15 @@
 import Link from "next/link";
 import TopAd from "../../components/ads/top-ad";
 import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/visit-care-guide/service-time" });
+export const metadata = pageSeo({
+  path: "/visit-care-guide/service-time",
+  title: "방문요양 이용시간 기준 안내 | 시간별 차이와 계산 방식",
+  description:
+    "방문요양 이용시간이 정해지는 방식과 시간별 차이, 등급별 월 한도액과의 관계, 실제 이용 사례와 주의사항을 안내합니다.",
+});
 
 export default function VisitCareServiceTimePage() {
   return (

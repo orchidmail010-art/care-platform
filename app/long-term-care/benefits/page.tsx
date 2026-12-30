@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/long-term-care/benefits" });
+export const metadata = pageSeo({
+  path: "/long-term-care/benefits",
+  title: "장기요양 혜택 안내 | 재가급여·시설급여·복지 혜택",
+  description:
+    "장기요양 제도로 받을 수 있는 재가급여와 시설급여, 복지 혜택을 정리하고 각 서비스의 이용 장점을 안내합니다.",
+});
 
 export default function LongTermCareBenefitsPage() {
   const faqs = [

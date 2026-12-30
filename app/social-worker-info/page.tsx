@@ -5,7 +5,12 @@ import BottomAd from "../components/ads/bottom-ad";
 import SiteHeader from "../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/social-worker-info" });
+export const metadata = pageSeo({
+  path: "/social-worker-info",
+  title: "사회복지사 안내 | 하는 일·자격 기준·취업 분야",
+  description:
+    "사회복지사가 하는 일과 요양기관에서의 역할, 자격 기준, 취업 가능한 분야, 요양보호사와의 차이를 정리했습니다.",
+});
 
 export default function SocialWorkerInfoPage() {
   return (

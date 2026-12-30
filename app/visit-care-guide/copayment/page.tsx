@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/visit-care-guide/copayment" });
+export const metadata = pageSeo({
+  path: "/visit-care-guide/copayment",
+  title: "방문요양 본인부담금 기준 안내 | 부담률과 감경 대상",
+  description:
+    "방문요양 본인부담금의 일반 부담률과 감경 대상, 등급별 월 한도액과의 관계, 한도 초과 시 본인부담금을 안내합니다.",
+});
 
 export default function VisitCareCopaymentPage() {
   return (

@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function JobsPage() {
   const tips = [
@@ -30,8 +27,6 @@ export default function JobsPage() {
           </div>
         </div>
 
-        <TopAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">구인구직 이용 안내</h2>
           <p className="mt-3">안전한 구인구직 활동을 위해 개인정보 노출에 유의하시고, 사기성 채용 공고에 주의하세요. 실제 공고 게시 기능은 준비 중입니다.</p>
@@ -49,14 +44,10 @@ export default function JobsPage() {
           </div>
         </article>
 
-        <MiddleAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">취업 준비 팁</h2>
           <p className="mt-3">지원 전 준비해야 할 서류와 면접 팁, 계약 시 유의사항을 초보자도 이해하기 쉽게 안내합니다.</p>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>

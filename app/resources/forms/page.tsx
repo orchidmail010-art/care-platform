@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function FormsResourcePage() {
   const faqs = [
@@ -42,8 +39,6 @@ export default function FormsResourcePage() {
           </div>
         </div>
 
-        <TopAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">1. 실무서식 개요</h2>
           <p className="mt-3">현장에서 자주 사용하는 서식의 목적과 기본 구성요소를 안내합니다. 서식은 기관 운영방식에 맞춰 활용하세요.</p>
@@ -69,8 +64,6 @@ export default function FormsResourcePage() {
           <p className="mt-3">서식을 실제 업무에 적용하는 예시와 운영 팁을 초보자 시각에서 설명합니다.</p>
         </article>
 
-        <MiddleAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
           <div className="mt-4 space-y-3">
@@ -85,8 +78,6 @@ export default function FormsResourcePage() {
             ))}
           </div>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>

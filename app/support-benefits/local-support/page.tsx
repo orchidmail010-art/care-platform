@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/support-benefits/local-support" });
+export const metadata = pageSeo({
+  path: "/support-benefits/local-support",
+  title: "장기요양 지자체 지원금 안내 | 지역별 지원 항목",
+  description:
+    "지자체 지원금이 무엇이고 지역마다 다른 이유, 확인해야 할 지원 항목과 신청 전 준비서류, 공단 지원과의 차이를 안내합니다.",
+});
 
 export default function LocalSupportPage() {
   return (

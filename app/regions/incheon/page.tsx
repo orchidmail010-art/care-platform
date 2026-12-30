@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function IncheonRegionPage() {
   const faqs = [
@@ -37,14 +34,10 @@ export default function IncheonRegionPage() {
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">인천 지역의 장기요양·방문요양 관련 일반 안내입니다. 구체적인 정책과 절차는 관할 기관에서 확인하세요.</p>
         </div>
 
-        <TopAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">지역 서비스 개요</h2>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">지역별 제공 서비스 및 지원 범위는 지자체별로 차이가 있습니다. 신청 전 관할 복지센터에 최신 안내를 문의하세요.</p>
         </article>
-
-        <MiddleAd />
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
@@ -60,8 +53,6 @@ export default function IncheonRegionPage() {
             ))}
           </div>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>

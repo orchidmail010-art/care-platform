@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/caregiver-info/salary" });
+export const metadata = pageSeo({
+  path: "/caregiver-info/salary",
+  title: "요양보호사 월급 안내 | 시설·방문요양 급여 차이",
+  description:
+    "요양보호사 월급이 기관과 근무 형태에 따라 어떻게 달라지는지 시설 급여와 방문요양 급여, 실제 수입 이야기로 정리했습니다.",
+});
 
 export default function CaregiverSalaryPage() {
   const faqs = [

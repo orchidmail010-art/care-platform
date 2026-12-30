@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function TemplatesResourcePage() {
   const faqs = [
@@ -42,8 +39,6 @@ export default function TemplatesResourcePage() {
           </div>
         </div>
 
-        <TopAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">1. 실무 템플릿 개요</h2>
           <p className="mt-3">템플릿의 목적과 기본 구성 요소, 사용 시 유의사항을 쉽게 설명합니다.</p>
@@ -69,8 +64,6 @@ export default function TemplatesResourcePage() {
           <p className="mt-3">보고서, 점검표 등 사회복지사 업무에 유용한 템플릿 활용법을 설명합니다.</p>
         </article>
 
-        <MiddleAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
           <div className="mt-4 space-y-3">
@@ -85,8 +78,6 @@ export default function TemplatesResourcePage() {
             ))}
           </div>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>

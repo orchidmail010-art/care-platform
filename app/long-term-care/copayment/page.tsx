@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/long-term-care/copayment" });
+export const metadata = pageSeo({
+  path: "/long-term-care/copayment",
+  title: "장기요양 본인부담금 안내 | 감면 대상과 부담 사례",
+  description:
+    "장기요양 본인부담금이 어떻게 정해지는지, 감면 대상과 감경 차이, 실제 부담 사례를 통해 핵심 내용을 정리했습니다.",
+});
 
 export default function LongTermCareCopaymentPage() {
   const faqs = [

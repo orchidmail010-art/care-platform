@@ -1,11 +1,15 @@
 import Link from "next/link";
 import TopAd from "../../components/ads/top-ad";
 import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/visit-care-guide/cost" });
+export const metadata = pageSeo({
+  path: "/visit-care-guide/cost",
+  title: "방문요양 실제 비용 안내 | 감면 사례와 한도 초과 비용",
+  description:
+    "방문요양 이용 시 실제로 부담하게 되는 비용과 감면 적용 사례, 월한도액과의 관계, 한도 초과 시 비용을 사례로 정리했습니다.",
+});
 
 export default function VisitCareCostPage() {
   return (

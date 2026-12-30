@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/social-worker-info/faq" });
+export const metadata = pageSeo({
+  path: "/social-worker-info/faq",
+  title: "사회복지사 자주 묻는 질문 | 자격·실습·취업·급여 FAQ",
+  description:
+    "사회복지사 자격과 실습, 취업, 급여에 대해 자주 묻는 질문을 모아 답변했습니다.",
+});
 
 export default function SocialWorkerFaqPage() {
   const faqs = [

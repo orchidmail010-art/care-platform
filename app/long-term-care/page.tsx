@@ -1,11 +1,15 @@
 import Link from "next/link";
 import TopAd from "../components/ads/top-ad";
 import MiddleAd from "../components/ads/middle-ad";
-import BottomAd from "../components/ads/bottom-ad";
 import SiteHeader from "../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/long-term-care" });
+export const metadata = pageSeo({
+  path: "/long-term-care",
+  title: "장기요양보험 안내 | 신청 대상·등급 절차·서비스 총정리",
+  description:
+    "장기요양보험이란 무엇인지와 신청 대상, 등급 판정 절차, 이용 가능한 서비스, 본인부담금 기준과 준비 서류를 한눈에 정리했습니다.",
+});
 
 export default function LongTermCarePage() {
   return (

@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
-import TopAd from "../../components/ads/top-ad";
-import MiddleAd from "../../components/ads/middle-ad";
-import BottomAd from "../../components/ads/bottom-ad";
 
 export default function CopaymentCalculatorInfoPage() {
   const faqs = [
@@ -52,14 +49,10 @@ export default function CopaymentCalculatorInfoPage() {
           </div>
         </div>
 
-        <TopAd />
-
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">본인부담금 기본 안내</h2>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">본인부담금은 서비스 단가와 이용 시간, 이용자의 감면 여부에 따라 달라집니다. 방문요양·가족요양 계산기는 위의 버튼에서 바로 이용하실 수 있으며, 그 밖의 계산 방식은 아래 안내를 참고하세요.</p>
         </article>
-
-        <MiddleAd />
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
@@ -75,8 +68,6 @@ export default function CopaymentCalculatorInfoPage() {
             ))}
           </div>
         </article>
-
-        <BottomAd />
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 링크</h2>

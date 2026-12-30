@@ -3,7 +3,12 @@ import SiteHeader from "../components/site-header";
 import AdLayout, { MiddleAd, BottomAd } from "../components/ad-layout";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/family-care-guide" });
+export const metadata = pageSeo({
+  path: "/family-care-guide",
+  title: "가족요양 제도 안내 | 조건·60분형·90분형·가족 범위",
+  description:
+    "가족요양이 무엇인지와 장기요양등급·요양보호사 자격 등 이용 조건, 60분형과 90분형 차이, 가능한 가족 범위와 주의사항을 정리했습니다.",
+});
 
 export default function FamilyCareGuidePage() {
   return (

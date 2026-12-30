@@ -5,7 +5,12 @@ import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
 import { pageSeo } from "@/lib/seo";
 
-export const metadata = pageSeo({ path: "/family-care-guide/dementia" });
+export const metadata = pageSeo({
+  path: "/family-care-guide/dementia",
+  title: "치매 가족요양 인정 기준 | 인지지원등급과 90분 적용",
+  description:
+    "치매가 있는 장기요양 대상자의 가족요양 인정 기준과 인지지원등급, 90분형 적용 여부, 가족관계와 이용 전 확인사항을 안내합니다.",
+});
 
 export default function FamilyCareGuideDementiaPage() {
   return (
