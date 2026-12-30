@@ -1,6 +1,9 @@
 import Link from "next/link";
 import SiteHeader from "../components/site-header";
 import AdLayout, { MiddleAd, BottomAd } from "../components/ad-layout";
+import { pageSeo } from "@/lib/seo";
+
+export const metadata = pageSeo({ path: "/family-care-guide" });
 
 export default function FamilyCareGuidePage() {
   return (

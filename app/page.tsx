@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SiteHeader from "./components/site-header";
+import EbookPromo from "./components/ebook-promo";
 
 const menuItems = [
   
@@ -88,7 +89,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="long-term-care" className="mx-auto w-full max-w-5xl px-4 pb-12 sm:px-6">
+      <section id="long-term-care" className="mx-auto w-full max-w-5xl px-4 pb-5 sm:px-6">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">신뢰할 수 있는 복지 안내</h2>
           <p className="mt-3 text-sm leading-6 text-slate-600 sm:text-base">
@@ -96,6 +97,10 @@ export default function Home() {
             실제 신청 전에는 국민건강보험공단 및 관할 지자체의 최신 공고를 반드시 함께 확인하세요.
           </p>
         </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-5xl px-4 pb-12 sm:px-6">
+        <EbookPromo />
       </section>
     </main>
   );

@@ -3,6 +3,9 @@ import TopAd from "../../components/ads/top-ad";
 import MiddleAd from "../../components/ads/middle-ad";
 import BottomAd from "../../components/ads/bottom-ad";
 import SiteHeader from "../../components/site-header";
+import { pageSeo } from "@/lib/seo";
+
+export const metadata = pageSeo({ path: "/social-worker-info/faq" });
 
 export default function SocialWorkerFaqPage() {
   const faqs = [

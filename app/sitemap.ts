@@ -4,7 +4,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://dolbomdoc.com";
   const paths = [
     "/",
-    "/calculators/copayment",
+    "/about",
+    "/privacy",
+    "/terms",
+    // "준비 중" 페이지(noindex)는 색인 대상에서 제외합니다:
+    // /calculators/copayment, /community/jobs, /community/questions, /community/reviews, /community/write
     "/calculators/monthly-limit",
     "/calculators/reduction",
     "/calculators/salary",
@@ -15,10 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/caregiver-info/jobs",
     "/caregiver-info/reality",
     "/caregiver-info/salary",
-    "/community/jobs",
-    "/community/questions",
-    "/community/reviews",
-    "/community/write",
     "/family-care-calculator",
     "/family-care-guide",
     "/family-care-guide/60min",
