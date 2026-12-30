@@ -27,25 +27,25 @@ export default function CopaymentCalculatorInfoPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">계산기 안내</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">계산기 안내</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">본인부담금 계산 안내</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">통합 본인부담금 계산기는 준비 중입니다. 지금은 이미 작동 중인 방문요양·가족요양 계산기를 아래 버튼에서 바로 이용하실 수 있습니다.</p>
 
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             <Link
               href="/visit-care-calculator"
-              className="rounded-xl bg-blue-700 px-4 py-3 text-center text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:px-5 sm:py-4 sm:text-base"
+              className="rounded-xl bg-[#0F766E] px-4 py-3 text-center text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:px-5 sm:py-4 sm:text-base"
             >
               방문요양 본인부담금 계산기 바로가기
             </Link>
             <Link
               href="/family-care-calculator"
-              className="rounded-xl border border-blue-700 bg-white px-4 py-3 text-center text-sm font-semibold text-blue-800 transition hover:bg-blue-50 sm:px-5 sm:py-4 sm:text-base"
+              className="rounded-xl border border-[#0F766E] bg-white px-4 py-3 text-center text-sm font-semibold text-[#115E59] transition hover:bg-[#E6F4F1] sm:px-5 sm:py-4 sm:text-base"
             >
               가족요양 급여 계산기 바로가기
             </Link>
@@ -65,7 +65,7 @@ export default function CopaymentCalculatorInfoPage() {
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
           <div className="mt-4 space-y-3">
             {faqs.map((faq) => (
-              <details key={faq.q} className="group overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+              <details key={faq.q} className="group overflow-hidden rounded-2xl border border-slate-200 bg-[#FAF9F6] shadow-sm">
                 <summary className="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-base font-semibold text-slate-900">
                   {faq.q}
                   <span className="text-slate-500">+</span>
@@ -81,19 +81,19 @@ export default function CopaymentCalculatorInfoPage() {
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 링크</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            <Link href="/visit-care-calculator" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/visit-care-calculator" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">방문요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">방문요양 본인부담금 계산기를 확인하세요.</p>
             </Link>
-            <Link href="/family-care-calculator" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/family-care-calculator" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">가족요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 급여 계산 안내 페이지로 이동합니다.</p>
             </Link>
-            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">지원금 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">본인부담금 감면과 지원 정보를 확인하세요.</p>
             </Link>
-            <Link href="/caregiver-info" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/caregiver-info" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">요양보호사 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">서비스 제공자 관련 정보를 확인하세요.</p>
             </Link>

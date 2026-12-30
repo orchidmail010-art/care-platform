@@ -9,12 +9,12 @@ export const metadata = pageSeo({ path: "/social-worker-info" });
 
 export default function SocialWorkerInfoPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">사회복지사 정보</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">사회복지사 정보</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">사회복지사 안내</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             사회복지사는 복지 서비스가 필요한 사람들에게 전문적인 상담과 지원을 제공하는 핵심 인력입니다. 이 페이지에서는
@@ -23,7 +23,7 @@ export default function SocialWorkerInfoPage() {
           <div className="mt-6">
             <Link
               href="/"
-              className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+              className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
             >
               메인으로 돌아가기
             </Link>
@@ -90,7 +90,7 @@ export default function SocialWorkerInfoPage() {
             사회복지사 관련하여 자주 묻는 질문들을 모았습니다.
           </p>
           <div className="mt-4 space-y-3">
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>사회복지사 2급 자격증은 어떻게 취득하나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>+</span>
@@ -101,7 +101,7 @@ export default function SocialWorkerInfoPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>사회복지사가 요양보호사 교육도 제공할 수 있나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>+</span>
@@ -113,7 +113,7 @@ export default function SocialWorkerInfoPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>요양기관에서 사회복지사는 어떤 행정 업무를 주로 하나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>+</span>
@@ -125,7 +125,7 @@ export default function SocialWorkerInfoPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>사회복지사 1급 시험은 언제 응시할 수 있나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>+</span>
@@ -144,21 +144,21 @@ export default function SocialWorkerInfoPage() {
           <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             <Link
               href="/caregiver-info"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50" 
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]" 
             >
               <h3 className="text-base font-semibold text-slate-900">요양보호사 정보</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">자격 취득, 업무 범위, 현장 가이드를 확인하세요.</p>
             </Link>
             <Link
               href="/family-care-guide"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">가족요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">가족요양 인정 기준과 월별 급여 정보를 제공합니다.</p>
             </Link>
             <Link
               href="/visit-care-guide"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">방문요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">이용시간, 등급별 한도액, 본인부담금 계산 기준을 확인하세요.</p>

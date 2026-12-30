@@ -7,14 +7,14 @@ export const metadata = pageSeo({ path: "/support-benefits" });
 
 export default function SupportBenefitsPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <AdLayout
           header={
             <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-              <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">지원금/감면 제도</p>
+              <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">지원금/감면 제도</p>
               <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">지원금 및 감면 제도 안내</h1>
               <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
                 장기요양 서비스 이용과 관련하여 본인부담금을 경감받을 수 있는 다양한 지원금 및 감면 제도를 안내합니다. 지자체 지원,
@@ -23,7 +23,7 @@ export default function SupportBenefitsPage() {
               <div className="mt-6">
                 <Link
                   href="/"
-                  className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+                  className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
                 >
                   메인으로 돌아가기
                 </Link>
@@ -36,7 +36,7 @@ export default function SupportBenefitsPage() {
             <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-2">
               <Link
                 href="/support-benefits/copayment-reduction"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">본인부담금 감면</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">본인부담금 감면 대상과 신청 정보를 자세히 확인할 수 있습니다.</p>
@@ -44,7 +44,7 @@ export default function SupportBenefitsPage() {
 
               <Link
                 href="/support-benefits/local-support"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">지자체 지원금</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">지역별 추가 지원금과 신청 방법을 확인하세요.</p>
@@ -52,7 +52,7 @@ export default function SupportBenefitsPage() {
 
               <Link
                 href="/support-benefits/documents"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">신청서류</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">감면 및 지원금 신청 시 필요한 주요 서류를 안내합니다.</p>
@@ -60,7 +60,7 @@ export default function SupportBenefitsPage() {
 
               <Link
                 href="/support-benefits/faq"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">자주 묻는 질문</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">지원금 및 감면 제도 관련 자주 묻는 질문을 모았습니다.</p>
@@ -126,7 +126,7 @@ export default function SupportBenefitsPage() {
               지원금 및 감면 제도에 대해 자주 묻는 질문들을 모았습니다.
             </p>
             <div className="mt-4 space-y-3">
-              <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                   <span>본인부담금 감면은 자동으로 적용되나요?</span>
                   <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>+</span>
@@ -138,7 +138,7 @@ export default function SupportBenefitsPage() {
                 </p>
               </details>
 
-              <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                   <span>지자체 지원금은 전국 공통인가요?</span>
                   <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>+</span>
@@ -150,7 +150,7 @@ export default function SupportBenefitsPage() {
                 </p>
               </details>
 
-              <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                   <span>본인부담금 감면 후에도 월 한도액을 초과하면 어떻게 되나요?</span>
                   <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>+</span>
@@ -162,7 +162,7 @@ export default function SupportBenefitsPage() {
                 </p>
               </details>
 
-              <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                   <span>감면 제도는 모든 장기요양 서비스에 적용되나요?</span>
                   <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>+</span>
@@ -184,7 +184,7 @@ export default function SupportBenefitsPage() {
             <div className="mt-4 grid gap-3 sm:grid-cols-3">
               <Link
                 href="/long-term-care"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-sm font-bold text-slate-900 sm:text-base">장기요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 등급 신청과 이용 절차를 확인하세요.</p>
@@ -192,7 +192,7 @@ export default function SupportBenefitsPage() {
 
               <Link
                 href="/visit-care-guide"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-sm font-bold text-slate-900 sm:text-base">방문요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">방문요양 이용 시간과 본인부담 기준을 확인하세요.</p>
@@ -200,7 +200,7 @@ export default function SupportBenefitsPage() {
 
               <Link
                 href="/family-care-guide"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-sm font-bold text-slate-900 sm:text-base">가족요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 인정 기준과 급여 조건을 확인하세요.</p>

@@ -9,12 +9,12 @@ export const metadata = pageSeo({ path: "/long-term-care" });
 
 export default function LongTermCarePage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">
             장기요양 안내
           </p>
 
@@ -32,7 +32,7 @@ export default function LongTermCarePage() {
           <div className="mt-6">
             <Link
               href="/visit-care-calculator"
-              className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+              className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
             >
               장기요양 계산기 바로가기
             </Link>
@@ -78,7 +78,7 @@ export default function LongTermCarePage() {
             </h2>
 
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
-              <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="text-base font-semibold text-slate-900">
                   인정조사 진행
                 </h3>
@@ -89,7 +89,7 @@ export default function LongTermCarePage() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="text-base font-semibold text-slate-900">
                   등급 판정
                 </h3>
@@ -179,7 +179,7 @@ export default function LongTermCarePage() {
             ].map((faq) => (
               <details
                 key={faq.q}
-                className="group overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm transition-shadow duration-200 ease-out"
+                className="group overflow-hidden rounded-xl border border-slate-200 bg-[#FAF9F6] shadow-sm transition-shadow duration-200 ease-out"
               >
                 <summary className="flex cursor-pointer items-center justify-between gap-4 px-4 py-4 text-sm font-bold text-slate-900 transition-colors duration-200 ease-out hover:text-slate-700">
                   {faq.q}
@@ -203,7 +203,7 @@ export default function LongTermCarePage() {
           <div className="mt-4 grid gap-3 sm:grid-cols-3">
             <Link
               href="/family-care-guide"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-sm font-bold text-slate-900 sm:text-base">가족요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">
@@ -213,7 +213,7 @@ export default function LongTermCarePage() {
 
             <Link
               href="/visit-care-guide"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-sm font-bold text-slate-900 sm:text-base">방문요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">
@@ -223,7 +223,7 @@ export default function LongTermCarePage() {
 
             <Link
               href="/support-benefits"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-sm font-bold text-slate-900 sm:text-base">지원금/감면 제도</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">

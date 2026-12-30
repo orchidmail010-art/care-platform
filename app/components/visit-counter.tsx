@@ -79,7 +79,7 @@ export default function VisitCounter() {
   return (
     <p
       aria-label={`오늘 방문자 ${counts.today.toLocaleString("ko-KR")}명, 누적 방문자 ${counts.total.toLocaleString("ko-KR")}명`}
-      className="inline-flex items-center gap-1.5 rounded-full border border-slate-100 bg-slate-50 px-2.5 py-1 text-[11px] font-medium tabular-nums text-slate-500"
+      className="inline-flex items-center gap-1.5 rounded-full border border-slate-100 bg-[#FAF9F6] px-2.5 py-1 text-[11px] font-medium tabular-nums text-slate-500"
     >
       <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
       <span>

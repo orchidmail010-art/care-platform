@@ -9,12 +9,12 @@ export const metadata = pageSeo({ path: "/family-care-guide/reviews" });
 
 export default function FamilyCareGuideReviewsPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">가족요양 후기</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">가족요양 후기</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">가족요양 실제 후기 모음</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             가족요양을 실제로 이용한 사례와 장단점, 실제 급여 경험과 주의사항을 쉽게 정리해 드립니다.
@@ -23,7 +23,7 @@ export default function FamilyCareGuideReviewsPage() {
           <div className="mt-6">
             <Link
               href="/family-care-calculator"
-              className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+              className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
             >
               가족요양 계산기 바로가기
             </Link>
@@ -97,7 +97,7 @@ export default function FamilyCareGuideReviewsPage() {
           </p>
 
           <div className="mt-4 space-y-3">
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>가족요양은 어떤 점이 가장 힘든가요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -112,7 +112,7 @@ export default function FamilyCareGuideReviewsPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>급여는 실제로 도움이 되나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -127,7 +127,7 @@ export default function FamilyCareGuideReviewsPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>가족요양은 누구에게 추천되나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -142,7 +142,7 @@ export default function FamilyCareGuideReviewsPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>실제 이용 후 가장 중요하게 느낀 점은?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -168,19 +168,19 @@ export default function FamilyCareGuideReviewsPage() {
           </p>
 
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <Link href="/family-care-guide/salary" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/family-care-guide/salary" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">가족요양 급여</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">급여 기준과 실제 계산 사례를 확인하세요.</p>
             </Link>
-            <Link href="/family-care-guide/conditions" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/family-care-guide/conditions" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">가족요양 조건</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 이용 조건과 인정 기준을 확인하세요.</p>
             </Link>
-            <Link href="/family-care-guide/dementia" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/family-care-guide/dementia" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">치매 가족요양</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">치매 관련 가족요양 인정 기준을 확인하세요.</p>
             </Link>
-            <Link href="/family-care-calculator" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/family-care-calculator" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">가족요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 본인부담금을 직접 계산해 보세요.</p>
             </Link>

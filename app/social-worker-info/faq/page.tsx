@@ -44,12 +44,12 @@ export default function SocialWorkerFaqPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">
             사회복지사 FAQ
           </p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">
@@ -88,7 +88,7 @@ export default function SocialWorkerFaqPage() {
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <Link
               href="/social-worker-info"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">사회복지사 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">사회복지사의 역할과 주요 정보를 확인하세요.</p>
@@ -96,7 +96,7 @@ export default function SocialWorkerFaqPage() {
 
             <Link
               href="/social-worker-info/certificate"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">자격증 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">사회복지사 자격 취득 방법을 알아보세요.</p>
@@ -104,7 +104,7 @@ export default function SocialWorkerFaqPage() {
 
             <Link
               href="/social-worker-info/jobs"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">취업 정보</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">사회복지사 취업처와 준비 팁을 확인하세요.</p>
@@ -112,7 +112,7 @@ export default function SocialWorkerFaqPage() {
 
             <Link
               href="/social-worker-info/salary"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">급여 정보</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">사회복지사 급여 수준과 사례를 확인하세요.</p>

@@ -13,12 +13,12 @@ const EFFECTIVE_DATE = "2026년 12월 30일";
 
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">정책 안내</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">정책 안내</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">개인정보처리방침</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             돌봄닥(이하 &ldquo;사이트&rdquo;)은 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 준수합니다.
@@ -75,7 +75,7 @@ export default function PrivacyPage() {
               Google 등 제3자에게 전달되는 정보에는 쿠키 식별자, 대략적인 접속 위치, 브라우저 정보 등이 포함될 수 있으며, 이름·전화번호
               같은 이용자가 직접 입력한 정보는 포함되지 않습니다.
             </p>
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">맞춤형 광고 거부·해제 방법</h3>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-1 text-sm leading-6 text-slate-700">
                 <li>
@@ -84,7 +84,7 @@ export default function PrivacyPage() {
                     href="https://adssettings.google.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-blue-700 hover:underline"
+                    className="font-medium text-[#0F766E] hover:underline"
                   >
                     adssettings.google.com
                   </a>
@@ -100,7 +100,7 @@ export default function PrivacyPage() {
                     href="https://policies.google.com/technologies/ads"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-blue-700 hover:underline"
+                    className="font-medium text-[#0F766E] hover:underline"
                   >
                     Google 광고 정책
                   </a>
@@ -165,10 +165,10 @@ export default function PrivacyPage() {
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="flex flex-wrap gap-3 text-sm font-medium">
-            <Link href="/terms" className="rounded-md border border-slate-200 bg-slate-50 px-4 py-2 text-slate-700 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/terms" className="rounded-md border border-slate-200 bg-[#FAF9F6] px-4 py-2 text-slate-700 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               이용약관 보기
             </Link>
-            <Link href="/about" className="rounded-md border border-slate-200 bg-slate-50 px-4 py-2 text-slate-700 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/about" className="rounded-md border border-slate-200 bg-[#FAF9F6] px-4 py-2 text-slate-700 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               돌봄닥 소개 보기
             </Link>
           </div>

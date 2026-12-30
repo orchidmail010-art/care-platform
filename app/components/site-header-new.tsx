@@ -195,7 +195,7 @@ function MobileNav({ items }: { items: NavItem[] }) {
             </svg>
           </button>
           {openMenu === item.label && (
-            <div className="flex flex-col bg-slate-50">
+            <div className="flex flex-col bg-[#FAF9F6]">
               {item.submenu.map((subitem) => (
                 <Link
                   key={subitem.label}

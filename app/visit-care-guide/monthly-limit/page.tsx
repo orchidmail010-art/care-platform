@@ -10,12 +10,12 @@ export const metadata = pageSeo({ path: "/visit-care-guide/monthly-limit" });
 
 export default function VisitCareMonthlyLimitPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">방문요양 월한도액</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">방문요양 월한도액</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">방문요양 월한도액 기준 안내</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             방문요양 이용 시 적용되는 월한도액 기준과 등급별 차이, 한도 초과 시 주의사항을 쉽게 안내합니다.
@@ -24,7 +24,7 @@ export default function VisitCareMonthlyLimitPage() {
           <div className="mt-6">
             <Link
               href="/visit-care-calculator"
-              className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+              className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
             >
               방문요양 계산기 바로가기
             </Link>
@@ -112,7 +112,7 @@ export default function VisitCareMonthlyLimitPage() {
           </p>
 
           <div className="mt-4 space-y-3">
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>월한도액은 등급마다 다른가요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -127,7 +127,7 @@ export default function VisitCareMonthlyLimitPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>한도를 초과하면 어떻게 되나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -142,7 +142,7 @@ export default function VisitCareMonthlyLimitPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>방문요양 계산기로 확인 가능한가요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -157,7 +157,7 @@ export default function VisitCareMonthlyLimitPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>본인부담금도 함께 증가하나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -183,19 +183,19 @@ export default function VisitCareMonthlyLimitPage() {
           </p>
 
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <Link href="/visit-care-guide/copayment" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/visit-care-guide/copayment" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">방문요양 본인부담금</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">본인부담금 기준과 계산 방법을 확인하세요.</p>
             </Link>
-            <Link href="/visit-care-calculator" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/visit-care-calculator" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">방문요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">방문요양 예산을 직접 계산해 보세요.</p>
             </Link>
-            <Link href="/support-benefits" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/support-benefits" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">지원금/감면 제도</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">지원금과 감면 정보를 함께 확인하세요.</p>
             </Link>
-            <Link href="/long-term-care" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/long-term-care" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">장기요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 등급과 이용 절차를 확인하세요.</p>
             </Link>

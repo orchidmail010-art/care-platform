@@ -27,12 +27,12 @@ export default function SalaryCalculatorInfoPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">계산기 안내</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">계산기 안내</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">급여 계산 안내</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">직종별 급여 구성과 계산 가이드를 제공합니다. 실제 계산기는 추후 제공될 예정입니다.</p>
         </div>
@@ -50,7 +50,7 @@ export default function SalaryCalculatorInfoPage() {
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
           <div className="mt-4 space-y-3">
             {faqs.map((faq) => (
-              <details key={faq.q} className="group overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+              <details key={faq.q} className="group overflow-hidden rounded-2xl border border-slate-200 bg-[#FAF9F6] shadow-sm">
                 <summary className="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-base font-semibold text-slate-900">
                   {faq.q}
                   <span className="text-slate-500">+</span>
@@ -66,19 +66,19 @@ export default function SalaryCalculatorInfoPage() {
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 링크</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            <Link href="/caregiver-info/salary" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/caregiver-info/salary" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">요양보호사 급여</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">요양보호사 급여와 수당 정보를 확인하세요.</p>
             </Link>
-            <Link href="/social-worker-info/salary" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/social-worker-info/salary" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">사회복지사 급여</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">사회복지사 급여 수준과 사례를 확인하세요.</p>
             </Link>
-            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">지원금 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">복지 관련 지원 혜택을 확인하세요.</p>
             </Link>
-            <Link href="/family-care-calculator" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/family-care-calculator" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">가족요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 급여 관련 정보를 확인하세요.</p>
             </Link>

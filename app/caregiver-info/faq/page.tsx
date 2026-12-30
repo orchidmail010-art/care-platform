@@ -44,12 +44,12 @@ export default function CaregiverFaqPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">
             요양보호사 FAQ
           </p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">
@@ -89,7 +89,7 @@ export default function CaregiverFaqPage() {
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <Link
               href="/caregiver-info"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">요양보호사 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">요양보호사 역할과 기본 정보를 확인하세요.</p>
@@ -97,7 +97,7 @@ export default function CaregiverFaqPage() {
 
             <Link
               href="/caregiver-info/certificate"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">자격증 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">자격증 취득 과정을 알아보세요.</p>
@@ -105,7 +105,7 @@ export default function CaregiverFaqPage() {
 
             <Link
               href="/caregiver-info/exam"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">시험일정 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">시험 일정과 준비 방법을 확인하세요.</p>
@@ -113,7 +113,7 @@ export default function CaregiverFaqPage() {
 
             <Link
               href="/caregiver-info/jobs"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">취업정보 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">취업 기관과 팁을 알아보세요.</p>
@@ -121,7 +121,7 @@ export default function CaregiverFaqPage() {
 
             <Link
               href="/caregiver-info/salary"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">월급 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">급여와 수입 정보를 확인하세요.</p>
@@ -129,7 +129,7 @@ export default function CaregiverFaqPage() {
 
             <Link
               href="/caregiver-info/reality"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">현실 후기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">요양보호사의 실제 경험담을 확인하세요.</p>

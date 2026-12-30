@@ -28,12 +28,12 @@ export default function LongTermCareGradePage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">
             장기요양 등급 안내
           </p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">
@@ -51,23 +51,23 @@ export default function LongTermCareGradePage() {
           <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
             <h2 className="text-lg font-bold text-slate-900 sm:text-xl">1~5등급 설명</h2>
             <div className="mt-4 space-y-4 text-sm leading-6 text-slate-700 sm:text-base">
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">1등급</h3>
                 <p>서서 이동이 어려우며 전반적인 일상생활 수행이 거의 불가능하여 상시 간병과 돌봄이 필요한 상태입니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">2등급</h3>
                 <p>여러 활동을 스스로 수행하기 어려워 상시 도움과 주기적인 돌봄이 필요한 상태입니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">3등급</h3>
                 <p>일상생활 수행이 부분적으로 어려우며 도움과 보조가 필요한 상태입니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">4등급</h3>
                 <p>일부 일상생활 수행이 가능하지만 활동 범위가 좁아 주기적인 돌봄과 지원이 필요한 상태입니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">5등급</h3>
                 <p>경미한 일상생활 지원이 필요하지만 비교적 독립적인 생활이 가능한 상태로, 제한된 급여를 받을 수 있습니다.</p>
               </div>
@@ -89,11 +89,11 @@ export default function LongTermCareGradePage() {
           <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
             <h2 className="text-lg font-bold text-slate-900 sm:text-xl">등급별 차이</h2>
             <div className="mt-4 grid gap-3 text-sm leading-6 text-slate-700 sm:grid-cols-2 sm:text-base">
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">등급별 지원 범위</h3>
                 <p>등급이 높을수록 시설급여와 재가급여 모두에서 더 많은 서비스와 지원을 받을 수 있습니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">인지지원등급과 일반 등급 차이</h3>
                 <p>인지지원등급은 신체적 장애보다는 인지 기능 중심으로 지원하며, 주요 목표는 일상생활 속 안전과 정신적 안정 지원입니다.</p>
               </div>
@@ -103,15 +103,15 @@ export default function LongTermCareGradePage() {
           <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
             <h2 className="text-lg font-bold text-slate-900 sm:text-xl">이용 가능 서비스</h2>
             <div className="mt-4 space-y-3 text-sm leading-6 text-slate-700 sm:text-base">
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">재가급여</h3>
                 <p>방문요양, 방문목욕, 방문간호, 주야간보호, 단기보호 등 가정에서 제공되는 다양한 돌봄 서비스를 이용할 수 있습니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">시설급여</h3>
                 <p>등급에 따라 시설에 입소하여 통합적인 돌봄과 치료를 받는 서비스도 이용 가능합니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">인지지원 서비스</h3>
                 <p>인지 기능 저하가 있는 경우 인지 활동 지원과 안전 관리 중심의 서비스를 받을 수 있습니다.</p>
               </div>
@@ -144,28 +144,28 @@ export default function LongTermCareGradePage() {
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
               <Link
                 href="/long-term-care"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">장기요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 제도 전체를 확인하고 등급 신청 절차를 살펴보세요.</p>
               </Link>
               <Link
                 href="/family-care-guide"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">가족요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 관련 지원과 이용 방법을 자세히 알아보세요.</p>
               </Link>
               <Link
                 href="/visit-care-guide"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">방문요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">방문요양 서비스와 본인부담금 정보를 참고하세요.</p>
               </Link>
               <Link
                 href="/support-benefits"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">지원금/감면 제도</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">감면 및 지원 제도를 통해 비용 부담을 줄이는 방법을 확인하세요.</p>

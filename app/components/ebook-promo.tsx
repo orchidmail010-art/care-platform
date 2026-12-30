@@ -22,34 +22,24 @@ const highlights = [
 type EbookPromoProps = {
   /** Hide the guide button when the section is already shown on the guide page. */
   showGuideLink?: boolean;
-  /** "teal" matches the redesigned home page; "blue" is the default used on older pages. */
-  variant?: "teal" | "blue";
+  /** Kept for call-site compatibility; every page now uses the warm teal tone. */
+  variant?: "teal";
 };
 
-export default function EbookPromo({ showGuideLink = true, variant = "blue" }: EbookPromoProps) {
-  const isTeal = variant === "teal";
-
-  const cardClass = isTeal
-    ? "rounded-3xl border border-teal-100 bg-gradient-to-br from-white via-white to-teal-50/70 p-5 shadow-sm sm:p-8"
-    : "rounded-2xl border border-blue-100 bg-white p-5 shadow-sm sm:p-6";
-  const guideBadgeClass = isTeal
-    ? "inline-flex rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700"
-    : "inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700";
-  const soonBadgeClass = isTeal
-    ? "inline-flex rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800"
-    : "inline-flex rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700";
-  const itemClass = isTeal
-    ? "rounded-2xl border border-stone-200/80 bg-[#FAF9F6] p-4"
-    : "rounded-xl border border-slate-200 bg-slate-50 p-4";
-  const primaryButtonClass = isTeal
-    ? "inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:text-base"
-    : "inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:text-base";
-  const secondaryButtonClass = isTeal
-    ? "inline-flex w-full items-center justify-center rounded-xl border border-teal-700/30 bg-white px-4 py-3 text-sm font-semibold text-teal-800 transition hover:bg-teal-50 sm:w-auto sm:px-5 sm:text-base"
-    : "inline-flex w-full items-center justify-center rounded-xl border border-blue-700 bg-white px-4 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-50 sm:w-auto sm:px-5 sm:text-base";
-  const secondaryNoShadowClass = isTeal
-    ? "inline-flex w-full items-center justify-center rounded-xl border border-teal-700/30 bg-white px-4 py-3 text-sm font-semibold text-teal-800 shadow-sm transition hover:bg-teal-50 sm:w-auto sm:px-5 sm:text-base"
-    : "inline-flex w-full items-center justify-center rounded-xl border border-blue-700 bg-white px-4 py-3 text-sm font-semibold text-blue-800 shadow-sm transition hover:bg-blue-50 sm:w-auto sm:px-5 sm:text-base";
+export default function EbookPromo({ showGuideLink = true }: EbookPromoProps) {
+  const cardClass =
+    "rounded-3xl border border-teal-100 bg-gradient-to-br from-white via-white to-teal-50/70 p-5 shadow-sm sm:p-8";
+  const guideBadgeClass =
+    "inline-flex rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700";
+  const soonBadgeClass =
+    "inline-flex rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800";
+  const itemClass = "rounded-2xl border border-stone-200/80 bg-[#FAF9F6] p-4";
+  const primaryButtonClass =
+    "inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:text-base";
+  const secondaryButtonClass =
+    "inline-flex w-full items-center justify-center rounded-xl border border-teal-700/30 bg-white px-4 py-3 text-sm font-semibold text-teal-800 transition hover:bg-teal-50 sm:w-auto sm:px-5 sm:text-base";
+  const secondaryNoShadowClass =
+    "inline-flex w-full items-center justify-center rounded-xl border border-teal-700/30 bg-white px-4 py-3 text-sm font-semibold text-teal-800 shadow-sm transition hover:bg-teal-50 sm:w-auto sm:px-5 sm:text-base";
 
   return (
     <section aria-labelledby="ebook-promo-title" className={cardClass}>
