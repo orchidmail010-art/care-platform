@@ -15,18 +15,18 @@ export default function WriteGuidePage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">커뮤니티 — 글쓰기 안내</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">커뮤니티 — 글쓰기 안내</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">글쓰기 전 확인사항</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">질문·후기·구인구직 글 작성 전 다음 항목을 확인하세요. 실제 저장 기능은 제공하지 않으니 안내용으로만 참고하세요.</p>
 
           <div className="mt-4 flex gap-3">
-            <Link href="/community/questions" className="rounded-md bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-600">질문게시판 안내</Link>
-            <Link href="/community/reviews" className="rounded-md bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-600">후기게시판 안내</Link>
+            <Link href="/community/questions" className="rounded-md bg-[#0F766E] px-4 py-2 text-sm font-medium text-white hover:bg-[#115E59]">질문게시판 안내</Link>
+            <Link href="/community/reviews" className="rounded-md bg-[#0F766E] px-4 py-2 text-sm font-medium text-white hover:bg-[#115E59]">후기게시판 안내</Link>
           </div>
         </div>
 
@@ -64,10 +64,10 @@ export default function WriteGuidePage() {
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            <Link href="/long-term-care" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">장기요양 안내</Link>
-            <Link href="/family-care-guide" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">가족요양 안내</Link>
-            <Link href="/visit-care-guide" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">방문요양 안내</Link>
-            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">지원금·감면 안내</Link>
+            <Link href="/long-term-care" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">장기요양 안내</Link>
+            <Link href="/family-care-guide" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">가족요양 안내</Link>
+            <Link href="/visit-care-guide" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">방문요양 안내</Link>
+            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">지원금·감면 안내</Link>
           </div>
         </section>
       </section>

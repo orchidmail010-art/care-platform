@@ -13,12 +13,12 @@ const EFFECTIVE_DATE = "2026년 12월 30일";
 
 export default function TermsPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">이용 안내</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">이용 안내</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">이용약관 및 면책 고지</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             본 약관은 돌봄닥(이하 &ldquo;사이트&rdquo;)이 제공하는 정보와 계산기 서비스를 이용할 때 적용되는 조건과 책임 사항을
@@ -50,7 +50,7 @@ export default function TermsPage() {
               수가와 월 한도액은 매년 또는 정책에 따라 바뀔 수 있습니다. 사이트는 최신 기준을 반영하기 위해 노력하지만, 고시 시점과
               사이트 반영 시점 사이에 차이가 있거나 오류가 있을 수 있습니다.
             </p>
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">면책</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">
                 사이트는 정확한 정보를 제공하기 위해 최선을 다하지만, 사이트의 정보나 계산기 결과를 신뢰하여 발생한 직·간접 손해에
@@ -113,10 +113,10 @@ export default function TermsPage() {
 
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="flex flex-wrap gap-3 text-sm font-medium">
-            <Link href="/privacy" className="rounded-md border border-slate-200 bg-slate-50 px-4 py-2 text-slate-700 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/privacy" className="rounded-md border border-slate-200 bg-[#FAF9F6] px-4 py-2 text-slate-700 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               개인정보처리방침 보기
             </Link>
-            <Link href="/about" className="rounded-md border border-slate-200 bg-slate-50 px-4 py-2 text-slate-700 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/about" className="rounded-md border border-slate-200 bg-[#FAF9F6] px-4 py-2 text-slate-700 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               돌봄닥 소개 보기
             </Link>
           </div>

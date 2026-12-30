@@ -27,18 +27,18 @@ export default function FormsResourcePage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">자료실 — Forms</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">자료실 — Forms</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">실무 서식 안내</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">현장 실무에서 자주 사용하는 서식 안내와 작성 팁을 제공합니다. 이 페이지는 안내용이며, 기관별 양식 기준을 확인하세요.</p>
 
           <div className="mt-4 flex gap-3">
-            <Link href="/caregiver-info" className="rounded-md bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-600">요양보호사 안내 보기</Link>
-            <Link href="/social-worker-info" className="rounded-md bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-600">사회복지사 안내 보기</Link>
+            <Link href="/caregiver-info" className="rounded-md bg-[#0F766E] px-4 py-2 text-sm font-medium text-white hover:bg-[#115E59]">요양보호사 안내 보기</Link>
+            <Link href="/social-worker-info" className="rounded-md bg-[#0F766E] px-4 py-2 text-sm font-medium text-white hover:bg-[#115E59]">사회복지사 안내 보기</Link>
           </div>
         </div>
 
@@ -75,7 +75,7 @@ export default function FormsResourcePage() {
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문</h2>
           <div className="mt-4 space-y-3">
             {faqs.map((faq) => (
-              <details key={faq.q} className="group overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+              <details key={faq.q} className="group overflow-hidden rounded-2xl border border-slate-200 bg-[#FAF9F6] shadow-sm">
                 <summary className="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-base font-semibold text-slate-900">
                   {faq.q}
                   <span className="text-slate-500">+</span>
@@ -91,19 +91,19 @@ export default function FormsResourcePage() {
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">지원금·감면 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">감면 대상과 절차를 확인하세요.</p>
             </Link>
-            <Link href="/caregiver-info" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/caregiver-info" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">요양보호사 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">제공자와 채용 정보를 확인하세요.</p>
             </Link>
-            <Link href="/family-care-calculator" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/family-care-calculator" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">가족요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 급여 안내 페이지로 이동합니다.</p>
             </Link>
-            <Link href="/visit-care-calculator" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/visit-care-calculator" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">방문요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">방문요양 급여 예측 안내입니다.</p>
             </Link>

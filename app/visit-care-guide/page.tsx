@@ -9,14 +9,14 @@ export const metadata = pageSeo({ path: "/visit-care-guide" });
 
 export default function VisitCareGuidePage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <AdLayout
           header={
             <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-              <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">방문요양 안내</p>
+              <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">방문요양 안내</p>
               <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">방문요양 제도 안내</h1>
               <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
                 방문요양은 장기요양보험 수급자의 가정을 요양보호사가 방문하여 신체활동과 일상생활을 지원하는 서비스입니다. 이 페이지는
@@ -27,7 +27,7 @@ export default function VisitCareGuidePage() {
               <div className="mt-6">
                 <Link
                   href="/visit-care-calculator"
-                  className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+                  className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
                 >
                   방문요양 계산기 바로가기
                 </Link>
@@ -50,7 +50,7 @@ export default function VisitCareGuidePage() {
                 방문요양은 장기요양 1등급부터 5등급, 인지지원등급까지 등급별 월 한도액 범위 안에서 이용합니다. 등급이 높을수록 월
                 한도액이 커지는 구조이며, 실제 이용 가능 횟수는 선택한 이용시간과 1회 수가에 따라 달라집니다.
               </p>
-              <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <div className="mt-4 rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="text-base font-semibold text-slate-900">등급별 한도 관리의 핵심</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">
                   월 총 급여가 등급 한도액을 초과하면 초과분은 본인 부담으로 반영될 수 있어, 이용시간과 횟수를 계획적으로 조정하는
@@ -65,7 +65,7 @@ export default function VisitCareGuidePage() {
                 방문요양 수가는 이용시간 구간(예: 30분, 60분, 90분, 120분 등)에 따라 다르게 적용됩니다. 이용시간이 길어질수록
                 1회 급여는 상승하므로 월 이용 횟수와 함께 계산해야 정확한 예상 비용을 확인할 수 있습니다.
               </p>
-              <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <div className="mt-4 rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="text-base font-semibold text-slate-900">수가 확인 포인트</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">
                   공단 고시 수가가 매년 또는 정책에 따라 조정될 수 있으므로, 계산기 사용 시점의 최신 수가 기준을 확인하는 것이
@@ -80,7 +80,7 @@ export default function VisitCareGuidePage() {
                 방문요양 본인부담금은 일반, 감경40%, 감경60% 등 본인부담률에 따라 계산됩니다. 기본적으로 총 급여에서 공단 부담금을
                 제외한 금액이 본인부담금이며, 등급 한도액을 초과한 금액은 추가 본인 부담이 발생할 수 있습니다.
               </p>
-              <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <div className="mt-4 rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="text-base font-semibold text-slate-900">계산식 예시 구조</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">
                   예상 총 급여 = 이용시간별 수가 × 월 이용 횟수, 본인부담금 = (한도 내 급여 × 본인부담률) + 한도 초과분 입니다.
@@ -125,7 +125,7 @@ export default function VisitCareGuidePage() {
                 ].map((faq) => (
                   <details
                     key={faq.q}
-                    className="group overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm transition-shadow duration-200 ease-out"
+                    className="group overflow-hidden rounded-xl border border-slate-200 bg-[#FAF9F6] shadow-sm transition-shadow duration-200 ease-out"
                   >
                     <summary className="flex cursor-pointer items-center justify-between gap-4 px-4 py-4 text-base font-semibold text-slate-900 transition-colors duration-200 ease-out hover:text-slate-700">
                       {faq.q}
@@ -149,7 +149,7 @@ export default function VisitCareGuidePage() {
               <div className="mt-4 grid gap-3 sm:grid-cols-3">
                 <Link
                   href="/family-care-guide"
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                  className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
                 >
                   <h3 className="text-base font-semibold text-slate-900">가족요양 안내</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-700">
@@ -159,7 +159,7 @@ export default function VisitCareGuidePage() {
 
                 <Link
                   href="/long-term-care"
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                  className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
                 >
                   <h3 className="text-base font-semibold text-slate-900">장기요양 안내</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-700">
@@ -169,7 +169,7 @@ export default function VisitCareGuidePage() {
 
                 <Link
                   href="/support-benefits"
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                  className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
                 >
                   <h3 className="text-base font-semibold text-slate-900">지원금/감면 제도</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-700">

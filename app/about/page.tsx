@@ -38,12 +38,12 @@ const principles = [
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">돌봄닥 소개</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">돌봄닥 소개</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">돌봄닥은 이렇게 만듭니다</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             돌봄닥은 장기요양·가족요양·방문요양을 이용하시는 분과 그 가족, 그리고 요양보호사·사회복지사로 일하시는 분들이
@@ -68,12 +68,12 @@ export default function AboutPage() {
             <h2 className="text-lg font-bold text-slate-900 sm:text-xl">무엇을 제공하나요</h2>
             <div className="mt-4 grid gap-3 sm:grid-cols-3">
               {services.map((service) => (
-                <div key={service.title} className="flex flex-col rounded-xl border border-slate-200 bg-slate-50 p-4">
+                <div key={service.title} className="flex flex-col rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                   <h3 className="text-base font-semibold text-slate-900">{service.title}</h3>
                   <p className="mt-2 flex-1 text-sm leading-6 text-slate-700">{service.description}</p>
                   <Link
                     href={service.href}
-                    className="mt-3 text-sm font-semibold text-blue-700 hover:underline"
+                    className="mt-3 text-sm font-semibold text-[#0F766E] hover:underline"
                   >
                     {service.linkLabel} →
                   </Link>
@@ -91,14 +91,14 @@ export default function AboutPage() {
             <ul className="mt-4 space-y-3">
               {principles.map((principle) => (
                 <li key={principle} className="flex gap-3 text-sm leading-6 text-slate-700 sm:text-base">
-                  <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-50 text-xs font-bold text-blue-700">
+                  <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#E6F4F1] text-xs font-bold text-[#0F766E]">
                     ✓
                   </span>
                   <span>{principle}</span>
                 </li>
               ))}
             </ul>
-            <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="mt-4 rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">꼭 먼저 확인해 주세요</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">
                 돌봄닥의 모든 안내와 계산기 결과는 참고용입니다. 실제 수급 자격, 등급, 월 한도액, 수가, 본인부담금, 감면 여부는
@@ -118,19 +118,19 @@ export default function AboutPage() {
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 페이지</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            <Link href="/visit-care-calculator" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/visit-care-calculator" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">방문요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">방문요양 본인부담금과 예상 급여를 계산해 보세요.</p>
             </Link>
-            <Link href="/family-care-calculator" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/family-care-calculator" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">가족요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 급여를 조건별로 계산해 보세요.</p>
             </Link>
-            <Link href="/privacy" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/privacy" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">개인정보처리방침</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">어떤 정보를 어떻게 처리하는지 확인하세요.</p>
             </Link>
-            <Link href="/terms" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/terms" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">
               <h3 className="text-base font-semibold text-slate-900">이용약관 및 면책 고지</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">정보 이용 시 확인해야 할 기준을 안내합니다.</p>
             </Link>

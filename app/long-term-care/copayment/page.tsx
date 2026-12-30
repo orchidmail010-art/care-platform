@@ -28,12 +28,12 @@ export default function LongTermCareCopaymentPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">
             장기요양 본인부담금
           </p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">
@@ -62,15 +62,15 @@ export default function LongTermCareCopaymentPage() {
           <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
             <h2 className="text-lg font-bold text-slate-900 sm:text-xl">감면 대상</h2>
             <div className="mt-4 space-y-3 text-sm leading-6 text-slate-700 sm:text-base">
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">기초생활수급자</h3>
                 <p>기초생활수급자는 본인부담금 0% 또는 매우 낮은 비율로 감면 받을 수 있습니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">차상위계층</h3>
                 <p>차상위계층은 소득 및 재산 기준에 따라 본인부담금 감면 혜택을 적용받을 수 있습니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">의료급여 대상자</h3>
                 <p>의료급여 수급권자는 장기요양 본인부담금을 추가로 감면 받을 수 있는 자격을 갖출 수 있습니다.</p>
               </div>
@@ -80,11 +80,11 @@ export default function LongTermCareCopaymentPage() {
           <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
             <h2 className="text-lg font-bold text-slate-900 sm:text-xl">감경 차이</h2>
             <div className="mt-4 grid gap-3 text-sm leading-6 text-slate-700 sm:grid-cols-2 sm:text-base">
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">감경 40%</h3>
                 <p>총 급여액의 9%를 본인이 부담하며, 나머지는 공단이 부담합니다. 중간 수준의 감면 혜택입니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <h3 className="font-semibold text-slate-900">감경 60%</h3>
                 <p>총 급여액의 6%를 본인이 부담하며, 공단 부담 비율은 낮아집니다. 감면 대상 범위가 더 제한적일 수 있습니다.</p>
               </div>
@@ -94,15 +94,15 @@ export default function LongTermCareCopaymentPage() {
           <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
             <h2 className="text-lg font-bold text-slate-900 sm:text-xl">실제 부담 사례</h2>
             <div className="mt-4 space-y-3 text-sm leading-6 text-slate-700 sm:text-base">
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <p className="font-semibold text-slate-900">사례 1: 1등급 일반</p>
                 <p>30분 방문요양 월 20회 이용 시, 본인부담률 15%가 적용되면 매달 일정 금액을 본인이 부담하게 됩니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <p className="font-semibold text-slate-900">사례 2: 감경 40%</p>
                 <p>감경 40%를 적용받는 경우 일반 이용자의 본인부담금보다 약 9% 더 낮은 금액만 부담하게 됩니다.</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
                 <p className="font-semibold text-slate-900">사례 3: 기초생활수급자</p>
                 <p>기초생활수급자는 본인부담금 0%가 적용되어 서비스 이용 비용 부담이 크게 줄어듭니다.</p>
               </div>
@@ -135,28 +135,28 @@ export default function LongTermCareCopaymentPage() {
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
               <Link
                 href="/long-term-care"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">장기요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 서비스와 전체 제도를 확인하세요.</p>
               </Link>
               <Link
                 href="/long-term-care/grade"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">등급 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">1~5등급과 인지지원등급의 차이를 자세히 살펴보세요.</p>
               </Link>
               <Link
                 href="/family-care-guide"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">가족요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">가족요양 이용과 본인부담금 관계를 알아보세요.</p>
               </Link>
               <Link
                 href="/support-benefits"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">지원금/감면 정보</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">본인부담금 감면과 추가 지원 혜택을 확인하세요.</p>

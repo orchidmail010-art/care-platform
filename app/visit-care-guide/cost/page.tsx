@@ -9,12 +9,12 @@ export const metadata = pageSeo({ path: "/visit-care-guide/cost" });
 
 export default function VisitCareCostPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">방문요양 실제 비용</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">방문요양 실제 비용</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">방문요양 실제 비용 안내</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             방문요양 이용 시 실제 발생하는 비용과 감면 적용 사례를 쉽게 설명해 드립니다.
@@ -23,7 +23,7 @@ export default function VisitCareCostPage() {
           <div className="mt-6">
             <Link
               href="/visit-care-calculator"
-              className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+              className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
             >
               방문요양 계산기 바로가기
             </Link>
@@ -95,7 +95,7 @@ export default function VisitCareCostPage() {
           </p>
 
           <div className="mt-4 space-y-3">
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>방문요양은 하루 몇 시간까지 이용할 수 있나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -110,7 +110,7 @@ export default function VisitCareCostPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>한도액을 초과하면 어떤 비용이 발생하나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -125,7 +125,7 @@ export default function VisitCareCostPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>감면 대상자는 비용이 얼마나 줄어드나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -140,7 +140,7 @@ export default function VisitCareCostPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>방문요양 비용은 어떻게 확인하나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -164,19 +164,19 @@ export default function VisitCareCostPage() {
           </p>
 
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <Link href="/visit-care-guide/copayment" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/visit-care-guide/copayment" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">본인부담금 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">본인부담금 기준과 계산 방법을 확인하세요.</p>
             </Link>
-            <Link href="/visit-care-guide/monthly-limit" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/visit-care-guide/monthly-limit" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">월한도액 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">월한도액 기준과 한도 관리 방법을 확인하세요.</p>
             </Link>
-            <Link href="/visit-care-calculator" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/visit-care-calculator" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">방문요양 계산기</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">방문요양 이용 계획을 계산해 보세요.</p>
             </Link>
-            <Link href="/support-benefits" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/support-benefits" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">지원금/감면 제도</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">지원금과 감면 정보를 함께 확인하세요.</p>
             </Link>

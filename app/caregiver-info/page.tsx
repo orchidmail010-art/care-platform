@@ -9,12 +9,12 @@ export const metadata = pageSeo({ path: "/caregiver-info" });
 
 export default function CaregiverInfoPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">요양보호사 정보</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">요양보호사 정보</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">요양보호사 안내</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             요양보호사는 장기요양보험 제도에서 핵심적인 돌봄 서비스를 제공하는 전문 인력입니다. 이 페이지에서는 요양보호사란
@@ -25,7 +25,7 @@ export default function CaregiverInfoPage() {
           <div className="mt-6">
             <Link
               href="/family-care-calculator"
-              className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+              className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
             >
               가족요양 계산기 바로가기
             </Link>
@@ -49,7 +49,7 @@ export default function CaregiverInfoPage() {
               요양보호사 자격증은 지정 교육기관에서 교육 과정을 이수한 뒤 국가시험에 합격하면 취득할 수 있습니다. 교육 이수
               시간, 시험 일정, 응시 자격은 제도 개편에 따라 변동될 수 있으므로 최신 공고를 반드시 확인해야 합니다.
             </p>
-            <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="mt-4 rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">자격 취득 전 체크 포인트</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">
                 교육기관의 지정 여부, 실습 가능 환경, 시험 준비 커리큘럼을 함께 비교하면 자격 취득 후 현장 적응에 도움이 됩니다.
@@ -63,7 +63,7 @@ export default function CaregiverInfoPage() {
               요양보호사 교육은 이론, 실기, 실습으로 구성되며 교육시간은 법령 및 정책에 따라 조정될 수 있습니다. 교육기관은
               지역별로 운영되므로 접근성, 수강 일정, 실습 연계 기관 여부를 확인해 선택하는 것이 좋습니다.
             </p>
-            <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="mt-4 rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">교육기관 선택 기준</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">
                 수강생 후기, 합격률, 실습 지원 체계, 취업 연계 프로그램 등을 비교하면 장기적인 경력 설계에 유리합니다.
@@ -85,7 +85,7 @@ export default function CaregiverInfoPage() {
               요양보호사 월급은 근무 시간, 고용 형태, 근무 기관, 지역 수가 구조에 따라 차이가 큽니다. 방문요양의 경우 실제 제공
               시간과 이동 시간, 기관 운영 방식이 소득에 영향을 줄 수 있어 계약 조건을 꼼꼼히 확인해야 합니다.
             </p>
-            <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="mt-4 rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">소득 확인 시 주의사항</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">
                 기본급, 수당, 근무시간 산정 방식, 4대보험 적용 여부를 함께 확인해야 실제 수령액을 정확히 예측할 수 있습니다.
@@ -129,7 +129,7 @@ export default function CaregiverInfoPage() {
               ].map((faq) => (
                 <details
                   key={faq.q}
-                  className="group overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm transition-shadow duration-200 ease-out"
+                  className="group overflow-hidden rounded-xl border border-slate-200 bg-[#FAF9F6] shadow-sm transition-shadow duration-200 ease-out"
                 >
                   <summary className="flex cursor-pointer items-center justify-between gap-4 px-4 py-4 text-base font-semibold text-slate-900 transition-colors duration-200 ease-out hover:text-slate-700">
                     {faq.q}
@@ -153,7 +153,7 @@ export default function CaregiverInfoPage() {
             <div className="mt-4 grid gap-3 sm:grid-cols-3">
               <Link
                 href="/family-care-guide"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">가족요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">
@@ -163,7 +163,7 @@ export default function CaregiverInfoPage() {
 
               <Link
                 href="/visit-care-guide"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">방문요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">
@@ -173,7 +173,7 @@ export default function CaregiverInfoPage() {
 
               <Link
                 href="/long-term-care"
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
               >
                 <h3 className="text-base font-semibold text-slate-900">장기요양 안내</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700">

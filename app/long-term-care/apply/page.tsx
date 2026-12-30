@@ -9,12 +9,12 @@ export const metadata = pageSeo({ path: "/long-term-care/apply" });
 
 export default function LongTermCareApplyPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">장기요양 신청</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">장기요양 신청</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">장기요양 신청방법 안내</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">
             장기요양보험 신청 절차와 준비서류, 등급판정 과정까지 쉽게 안내합니다.
@@ -23,7 +23,7 @@ export default function LongTermCareApplyPage() {
           <div className="mt-6">
             <Link
               href="/long-term-care"
-              className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+              className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
             >
               장기요양 메인 바로가기
             </Link>
@@ -106,7 +106,7 @@ export default function LongTermCareApplyPage() {
           </p>
 
           <div className="mt-4 space-y-3">
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>장기요양 신청은 어디에서 하나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -122,7 +122,7 @@ export default function LongTermCareApplyPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>가족이 대신 신청 가능한가요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -137,7 +137,7 @@ export default function LongTermCareApplyPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>신청 후 결과까지 얼마나 걸리나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -153,7 +153,7 @@ export default function LongTermCareApplyPage() {
               </p>
             </details>
 
-            <details className="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <details className="group rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-slate-900 sm:text-base">
                 <span>꼭 공단 방문을 해야 하나요?</span>
                 <span className="text-base leading-none text-slate-500 group-open:hidden" aria-hidden>
@@ -179,19 +179,19 @@ export default function LongTermCareApplyPage() {
           </p>
 
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <Link href="/long-term-care/grade" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/long-term-care/grade" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">장기요양 등급 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 등급 기준과 서비스 범위를 확인하세요.</p>
             </Link>
-            <Link href="/support-benefits/documents" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/support-benefits/documents" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">신청서류 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">신청 시 필요한 서류 목록을 확인하세요.</p>
             </Link>
-            <Link href="/long-term-care" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/long-term-care" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">장기요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 제도와 이용 가능한 서비스를 확인하세요.</p>
             </Link>
-            <Link href="/support-benefits" className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
+            <Link href="/support-benefits" className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 shadow-sm transition hover:border-slate-300 hover:bg-white">
               <h3 className="text-base font-semibold text-slate-900">지원금/감면 제도</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">지원금과 본인부담 경감 제도를 확인하세요.</p>
             </Link>

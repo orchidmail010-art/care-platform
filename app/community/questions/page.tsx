@@ -15,18 +15,18 @@ export default function QuestionsPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">커뮤니티 — 질문</p>
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">커뮤니티 — 질문</p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">장기요양 질문게시판 (준비 중)</h1>
           <p className="mt-4 text-sm leading-6 text-slate-700 sm:text-base">장기요양·가족요양·방문요양 관련 질문을 남길 수 있는 공간 안내입니다. 현재는 게시판 기능 준비 중이며, 안내형 페이지로 제공됩니다.</p>
 
           <div className="mt-4 flex gap-3">
-            <Link href="/long-term-care" className="rounded-md bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-600">장기요양 안내</Link>
-            <Link href="/visit-care-guide" className="rounded-md bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-600">방문요양 안내</Link>
+            <Link href="/long-term-care" className="rounded-md bg-[#0F766E] px-4 py-2 text-sm font-medium text-white hover:bg-[#115E59]">장기요양 안내</Link>
+            <Link href="/visit-care-guide" className="rounded-md bg-[#0F766E] px-4 py-2 text-sm font-medium text-white hover:bg-[#115E59]">방문요양 안내</Link>
           </div>
         </div>
 
@@ -40,19 +40,19 @@ export default function QuestionsPage() {
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 text-slate-700">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">예시: 자주 묻는 질문</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">등급 판정에 필요한 서류</h3>
               <p className="mt-2 text-sm text-slate-700">의료 소견서, 가족관계증명서 등 기본 서류 안내.</p>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">방문요양 서비스 시간 변경</h3>
               <p className="mt-2 text-sm text-slate-700">변경 요청 시 제공기관과 사전 협의가 필요합니다.</p>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">감면 신청 문의</h3>
               <p className="mt-2 text-sm text-slate-700">지자체별 기준이 다르니 관할 기관 확인을 권장합니다.</p>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-slate-900">서비스 불만 접수 방법</h3>
               <p className="mt-2 text-sm text-slate-700">먼저 제공기관에 문의 후, 필요 시 관할 기관에 신고하세요.</p>
             </div>
@@ -65,7 +65,7 @@ export default function QuestionsPage() {
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">자주 묻는 질문 예시</h2>
           <div className="mt-4 space-y-3">
             {faqs.map((f) => (
-              <details key={f.q} className="group overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+              <details key={f.q} className="group overflow-hidden rounded-2xl border border-slate-200 bg-[#FAF9F6] shadow-sm">
                 <summary className="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-base font-semibold text-slate-900">{f.q}<span className="text-slate-500">+</span></summary>
                 <div className="border-t border-slate-200 px-5 py-4 text-sm leading-6 text-slate-700">{f.a}</div>
               </details>
@@ -78,11 +78,11 @@ export default function QuestionsPage() {
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <h2 className="text-lg font-bold text-slate-900 sm:text-xl">관련 서비스</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            <Link href="/long-term-care" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">장기요양 안내</Link>
-            <Link href="/family-care-guide" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">가족요양 안내</Link>
-            <Link href="/visit-care-guide" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">방문요양 안내</Link>
-            <Link href="/caregiver-info" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">요양보호사 안내</Link>
-            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-blue-300 hover:bg-blue-50">지원금·감면 안내</Link>
+            <Link href="/long-term-care" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">장기요양 안내</Link>
+            <Link href="/family-care-guide" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">가족요양 안내</Link>
+            <Link href="/visit-care-guide" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">방문요양 안내</Link>
+            <Link href="/caregiver-info" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">요양보호사 안내</Link>
+            <Link href="/support-benefits" className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]">지원금·감면 안내</Link>
           </div>
         </section>
       </section>

@@ -7,14 +7,14 @@ export const metadata = pageSeo({ path: "/family-care-guide" });
 
 export default function FamilyCareGuidePage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <AdLayout
           header={
             <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-              <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">가족요양 안내</p>
+              <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">가족요양 안내</p>
               <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">
                 가족요양 제도 안내
               </h1>
@@ -27,7 +27,7 @@ export default function FamilyCareGuidePage() {
               <div className="mt-6">
                 <Link
                   href="/family-care-calculator"
-                  className="inline-flex w-full items-center justify-center rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800 sm:w-auto sm:px-5 sm:py-3 sm:text-base"
+                  className="inline-flex w-full items-center justify-center rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#115E59] sm:w-auto sm:px-5 sm:py-3 sm:text-base"
                 >
                   가족요양 계산기 바로가기
                 </Link>
@@ -61,13 +61,13 @@ export default function FamilyCareGuidePage() {
             <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
               <h2 className="text-lg font-bold text-slate-900 sm:text-xl">60분형과 90분형 차이</h2>
               <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+                <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                   <h3 className="text-base font-semibold text-slate-900">60분형</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-700">
                     일반적인 가족요양 기준으로 적용되는 유형입니다. 월 이용 횟수와 급여는 공단 기준과 제공 조건에 따라 산정됩니다.
                   </p>
                 </div>
-                <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+                <div className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4">
                   <h3 className="text-base font-semibold text-slate-900">90분형</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-700">
                     만 65세 이상 배우자 돌봄 또는 치매·문제행동 등 공단 인정 조건이 있는 경우에 적용 가능한 조건부 유형입니다.
@@ -122,7 +122,7 @@ export default function FamilyCareGuidePage() {
                 ].map((faq) => (
                   <details
                     key={faq.q}
-                    className="group overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm transition-shadow duration-200 ease-out"
+                    className="group overflow-hidden rounded-xl border border-slate-200 bg-[#FAF9F6] shadow-sm transition-shadow duration-200 ease-out"
                   >
                     <summary className="flex cursor-pointer items-center justify-between gap-4 px-4 py-4 text-base font-semibold text-slate-900 transition-colors duration-200 ease-out hover:text-slate-700">
                       {faq.q}
@@ -146,7 +146,7 @@ export default function FamilyCareGuidePage() {
               <div className="mt-4 grid gap-3 sm:grid-cols-3">
                 <Link
                   href="/long-term-care"
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                  className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
                 >
                   <h3 className="text-base font-semibold text-slate-900">장기요양 안내</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-700">
@@ -156,7 +156,7 @@ export default function FamilyCareGuidePage() {
 
                 <Link
                   href="/visit-care-guide"
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                  className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
                 >
                   <h3 className="text-base font-semibold text-slate-900">방문요양 안내</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-700">
@@ -166,7 +166,7 @@ export default function FamilyCareGuidePage() {
 
                 <Link
                   href="/support-benefits"
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+                  className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
                 >
                   <h3 className="text-base font-semibold text-slate-900">지원금/감면 제도</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-700">

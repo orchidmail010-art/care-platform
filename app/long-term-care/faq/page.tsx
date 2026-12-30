@@ -44,12 +44,12 @@ export default function LongTermCareFaqPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen bg-[#FAF9F6] text-slate-800">
       <SiteHeader />
 
       <section className="mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
+          <p className="inline-flex rounded-full bg-[#E6F4F1] px-3 py-1 text-xs font-medium text-[#0F766E]">
             장기요양 FAQ
           </p>
           <h1 className="mt-3 text-2xl font-bold leading-tight text-slate-900 sm:text-4xl">
@@ -85,7 +85,7 @@ export default function LongTermCareFaqPage() {
             장기요양 급여액은 선택한 서비스, 이용 시간(또는 횟수), 월 이용 횟수, 해당 등급의 한도액에 따라 결정됩니다.
           </p>
           <div className="mt-4 space-y-3 text-sm leading-6 text-slate-700 sm:text-base">
-            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
               <p className="font-semibold text-slate-900">급여액 = 서비스 수가 × 이용 시간(또는 횟수) × 월 이용 횟수</p>
               <p className="mt-2">
                 이 금액에서 공단 부담을 제외한 나머지가 본인부담금으로 계산됩니다. 정확한 계산은 계산기를 통해 확인할 수 있습니다.
@@ -101,7 +101,7 @@ export default function LongTermCareFaqPage() {
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <Link
               href="/long-term-care"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">장기요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 제도 전체를 확인하세요.</p>
@@ -109,7 +109,7 @@ export default function LongTermCareFaqPage() {
 
             <Link
               href="/long-term-care/grade"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">등급 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">1~5등급과 인지지원등급을 알아보세요.</p>
@@ -117,7 +117,7 @@ export default function LongTermCareFaqPage() {
 
             <Link
               href="/long-term-care/copayment"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">본인부담금 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">본인부담금 계산과 감면을 확인하세요.</p>
@@ -125,7 +125,7 @@ export default function LongTermCareFaqPage() {
 
             <Link
               href="/long-term-care/benefits"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">혜택 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">장기요양 서비스와 복지 혜택을 살펴보세요.</p>
@@ -133,7 +133,7 @@ export default function LongTermCareFaqPage() {
 
             <Link
               href="/family-care-guide"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">가족요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">가족이 제공하는 돌봄을 알아보세요.</p>
@@ -141,7 +141,7 @@ export default function LongTermCareFaqPage() {
 
             <Link
               href="/visit-care-guide"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-4 transition hover:border-[#0F766E]/40 hover:bg-[#E6F4F1]"
             >
               <h3 className="text-base font-semibold text-slate-900">방문요양 안내</h3>
               <p className="mt-2 text-sm leading-6 text-slate-700">방문요양 서비스를 자세히 확인하세요.</p>
