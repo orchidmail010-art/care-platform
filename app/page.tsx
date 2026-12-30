@@ -1,28 +1,27 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ComponentType, SVGProps } from "react";
 import SiteHeader from "./components/site-header";
 import EbookPromo from "./components/ebook-promo";
 import HomeQuickCalc from "./components/home-quick-calc";
+import heroCare from "../public/hero-care.jpg";
 import {
   IconArrowRight,
   IconBadgeCheck,
+  IconCalculator,
   IconChartColumn,
-  IconCheck,
   IconClipboardCheck,
   IconClipboardList,
-  IconClock,
-  IconCalculator,
   IconCoins,
-  IconHeartPulse,
   IconHome,
   IconHomeHeart,
   IconShieldCheck,
-  IconUsers,
+  IconSparkle,
 } from "./components/home-icons";
 
 type IconType = ComponentType<SVGProps<SVGSVGElement>>;
 
-const services: Array<{
+const quickLinks: Array<{
   title: string;
   description: string;
   href: string;
@@ -30,46 +29,32 @@ const services: Array<{
   iconBoxClass: string;
 }> = [
   {
-    title: "장기요양",
-    description: "신청 방법부터 등급 판정·이용 절차까지 한눈에",
-    href: "/long-term-care",
+    title: "장기요양등급 신청",
+    description: "신청 방법 · 준비서류 · 절차 한눈에",
+    href: "/long-term-care/apply",
     icon: IconClipboardCheck,
     iconBoxClass: "bg-teal-50 text-teal-700",
   },
   {
-    title: "가족요양 안내",
-    description: "인정 조건과 실제 받을 수 있는 급여 금액",
-    href: "/family-care-guide",
-    icon: IconHomeHeart,
-    iconBoxClass: "bg-teal-50 text-teal-700",
-  },
-  {
-    title: "방문요양 안내",
-    description: "이용시간·월 한도액·본인부담금 기준",
+    title: "방문요양 · 가족요양",
+    description: "이용 시간 · 인정 조건 · 급여 안내",
     href: "/visit-care-guide",
-    icon: IconClock,
-    iconBoxClass: "bg-teal-50 text-teal-700",
+    icon: IconHomeHeart,
+    iconBoxClass: "bg-orange-50 text-[#EA580C]",
   },
   {
-    title: "요양보호사 정보",
-    description: "자격 취득부터 급여·현장 이야기까지",
-    href: "/caregiver-info",
-    icon: IconHeartPulse,
-    iconBoxClass: "bg-teal-50 text-teal-700",
+    title: "돌봄비용 계산기",
+    description: "등급 · 시간별 본인부담금 3초 확인",
+    href: "/visit-care-calculator",
+    icon: IconCalculator,
+    iconBoxClass: "bg-emerald-50 text-emerald-700",
   },
   {
-    title: "사회복지사 정보",
-    description: "상담·사례관리·취업 정보를 정리",
-    href: "/social-worker-info",
-    icon: IconUsers,
-    iconBoxClass: "bg-teal-50 text-teal-700",
-  },
-  {
-    title: "지원금",
-    description: "본인부담 경감과 지자체 지원금 제도",
+    title: "돌봄 가이드",
+    description: "지원금 · 감면 · 요양보호사 정보",
     href: "/support-benefits",
     icon: IconCoins,
-    iconBoxClass: "bg-amber-50 text-amber-800",
+    iconBoxClass: "bg-amber-50 text-amber-700",
   },
 ];
 
@@ -109,13 +94,13 @@ const steps: Array<{
 
 const trustPoints: Array<{ title: string; description: string; icon: IconType }> = [
   {
-    title: "4년 차 현직 정리",
+    title: "현직 방문요양 사회복지사 정리",
     description: "방문요양 현장에서 일하는 사회복지사가 직접 정리했습니다.",
     icon: IconBadgeCheck,
   },
   {
     title: "계산기 무료 · 가입 없음",
-    description: "로그인도, 개인정보 입력도 필요 없습니다.",
+    description: "가입 없이 무료, 개인정보 입력도 필요 없습니다.",
     icon: IconShieldCheck,
   },
   {
@@ -149,109 +134,134 @@ export default function Home() {
       <SiteHeader />
 
       {/* 히어로 */}
-      <section className="relative overflow-hidden">
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#F0FBF8] via-[#F7FCFA] to-white">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 top-0 h-[460px] bg-[radial-gradient(55%_60%_at_82%_0%,#CCFBF1_0%,rgba(204,251,241,0)_70%)] opacity-80"
+          className="pointer-events-none absolute -left-24 top-10 h-64 w-64 rounded-full bg-teal-100/60 blur-3xl"
         />
-        <div className="relative mx-auto w-full max-w-5xl px-4 pb-12 pt-9 sm:px-6 sm:pb-16 sm:pt-14 lg:pb-20 lg:pt-16">
-          <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-20 top-0 h-72 w-72 rounded-full bg-orange-100/50 blur-3xl"
+        />
+
+        <div className="relative mx-auto w-full max-w-6xl px-4 pb-10 pt-8 sm:px-6 sm:pb-12 sm:pt-12 lg:pt-14">
+          <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
             <div>
-              <p className="inline-flex items-center gap-1.5 rounded-full border border-teal-200/70 bg-teal-50 px-3 py-1 text-[11px] font-semibold text-teal-800 sm:text-xs">
-                <IconBadgeCheck className="h-3.5 w-3.5" />
-                현직 방문요양 사회복지사가 정리한 돌봄 정보
+              <p className="inline-flex items-center gap-1.5 rounded-full bg-white/80 px-3 py-1 text-[11px] font-semibold text-teal-800 ring-1 ring-teal-100 sm:text-xs">
+                <IconSparkle className="h-3.5 w-3.5" />
+                어르신 돌봄 정보, 어렵지 않게
               </p>
 
-              <h1 className="mt-4 text-[1.75rem] font-extrabold leading-[1.25] tracking-tight text-stone-900 [word-break:keep-all] sm:text-4xl lg:text-[2.6rem] lg:leading-[1.2]">
-                복잡한 장기요양,
+              <h1 className="mt-4 text-[1.85rem] font-extrabold leading-[1.25] tracking-tight text-stone-900 [word-break:keep-all] sm:text-4xl lg:text-[2.75rem] lg:leading-[1.2]">
+                어르신 돌봄, 막막할 때
                 <br />
-                <span className="text-[#0F766E]">3초 만에</span> 확인하세요
+                <span className="text-[#0F766E]">돌봄닥</span>에서 한 번에
               </h1>
 
               <p className="mt-4 max-w-xl text-sm leading-7 text-stone-600 [word-break:keep-all] sm:text-base">
-                등급별 월 한도액과 본인부담금, 가족요양 조건까지.
-                <br className="hidden sm:block" /> 어려운 장기요양 정보를 현장 경험으로 쉽게 풀어드립니다.
+                장기요양 신청부터 방문요양·가족요양 조건, 본인부담금 계산까지.
+                <br className="hidden sm:block" /> 어려운 돌봄 정보를 현장 경험으로 쉽게 풀어드립니다.
               </p>
 
-              <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
-                <Link
-                  href="/visit-care-calculator"
-                  className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#0F766E] px-5 py-3.5 text-sm font-semibold text-white shadow-sm shadow-teal-900/10 transition hover:bg-[#115E59] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] sm:text-base"
-                >
-                  방문요양 계산기
-                  <IconArrowRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  href="/family-care-calculator"
-                  className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-stone-300 bg-white px-5 py-3.5 text-sm font-semibold text-stone-800 transition hover:border-teal-600 hover:text-teal-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] sm:text-base"
-                >
-                  가족요양 계산기
-                </Link>
-              </div>
-
-              <ul className="mt-5 flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-medium text-stone-500">
-                <li className="inline-flex items-center gap-1">
-                  <IconCheck className="h-3.5 w-3.5 text-teal-600" />
-                  가입 없이 무료
+              <ul className="mt-5 flex flex-wrap gap-2 text-[11px] font-semibold sm:text-xs">
+                <li className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-teal-800 ring-1 ring-teal-100">
+                  <IconBadgeCheck className="h-3.5 w-3.5 text-teal-600" />
+                  현직 방문요양 사회복지사 정리
                 </li>
-                <li className="inline-flex items-center gap-1">
-                  <IconCheck className="h-3.5 w-3.5 text-teal-600" />
-                  개인정보 입력 없음
-                </li>
-                <li className="inline-flex items-center gap-1">
-                  <IconCheck className="h-3.5 w-3.5 text-teal-600" />
-                  2026년 기준 수치
+                <li className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-teal-800 ring-1 ring-teal-100">
+                  <IconShieldCheck className="h-3.5 w-3.5 text-teal-600" />
+                  가입·상담 입력 없음 · 100% 무료
                 </li>
               </ul>
+
+              <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
+                <a
+                  href="#quick-calc"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F97352] px-5 py-3.5 text-sm font-bold text-white shadow-sm shadow-orange-900/15 transition hover:bg-[#EA580C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#EA580C] sm:text-base"
+                >
+                  3초 본인부담금 계산
+                  <IconArrowRight className="h-4 w-4" />
+                </a>
+                <Link
+                  href="/grade-check"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#0F766E]/30 bg-white px-5 py-3.5 text-sm font-bold text-[#0F766E] shadow-sm shadow-teal-900/5 transition hover:border-[#0F766E]/50 hover:bg-teal-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] sm:text-base"
+                >
+                  장기요양등급 자가진단
+                </Link>
+              </div>
             </div>
 
-            <HomeQuickCalc />
+            <div className="relative">
+              <div className="relative overflow-hidden rounded-[2rem] bg-white shadow-[0_30px_70px_-35px_rgba(15,118,110,0.55)] ring-8 ring-white/70">
+                <Image
+                  src={heroCare}
+                  alt="한국 가정 거실 소파에서 손을 잡고 함께 웃는 70~80대 할머니와 30~40대 여성 보호자"
+                  priority
+                  sizes="(min-width: 1024px) 480px, 100vw"
+                  className="h-auto w-full object-cover"
+                />
+              </div>
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-4 -left-4 -z-0 hidden h-24 w-24 rounded-full bg-teal-100/70 blur-xl sm:block"
+              />
+            </div>
+          </div>
+
+          {/* 4칸 바로가기 카드 */}
+          <div className="mt-9 grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
+            {quickLinks.map((item) => {
+              const Icon = item.icon;
+              return (
+                <Link
+                  key={item.title}
+                  href={item.href}
+                  className="group flex items-start gap-3 rounded-2xl border border-stone-200/70 bg-white p-4 shadow-sm shadow-stone-900/[0.03] transition hover:-translate-y-0.5 hover:border-teal-200 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E]"
+                >
+                  <span className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${item.iconBoxClass}`}>
+                    <Icon className="h-5 w-5" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-[15px] font-bold text-stone-900 [word-break:keep-all]">{item.title}</span>
+                    <span className="mt-1 block text-xs leading-5 text-stone-500 [word-break:keep-all] sm:text-[13px]">
+                      {item.description}
+                    </span>
+                  </span>
+                </Link>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* 핵심 서비스 */}
-      <section className="mx-auto w-full max-w-5xl px-4 py-10 sm:px-6 sm:py-14">
-        <div className="max-w-2xl">
-          <p className="text-xs font-bold tracking-wider text-teal-700">서비스</p>
-          <h2 className="mt-1 text-xl font-bold tracking-tight text-stone-900 [word-break:keep-all] sm:text-2xl">
-            필요한 정보를 골라 보세요
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-stone-600 [word-break:keep-all] sm:text-base">
-            장기요양·가족요양·방문요양부터 요양보호사·사회복지사·지원금까지 한곳에 정리했습니다.
-          </p>
-        </div>
+      {/* 3초 본인부담금 미리보기 */}
+      <section id="quick-calc" className="scroll-mt-24 bg-[#FAF9F6]">
+        <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-xs font-bold tracking-wider text-[#EA580C]">1분 만에 확인</p>
+            <h2 className="mt-1 text-xl font-bold tracking-tight text-stone-900 [word-break:keep-all] sm:text-2xl">
+              내 등급 본인부담금, 지금 바로 확인해 보세요
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-stone-600 [word-break:keep-all] sm:text-base">
+              등급과 본인부담률만 누르면 예상 금액이 바로 나옵니다. 연락처 입력 없이 무료로 확인하세요.
+            </p>
+          </div>
 
-        <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
-          {services.map((item) => {
-            const Icon = item.icon;
-            return (
-              <Link
-                key={item.title}
-                href={item.href}
-                className="group flex flex-col rounded-2xl border border-stone-200/80 bg-white p-5 shadow-sm shadow-stone-900/[0.03] transition hover:-translate-y-0.5 hover:border-teal-200 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E]"
-              >
-                <span
-                  className={`inline-flex h-11 w-11 items-center justify-center rounded-xl ${item.iconBoxClass}`}
-                >
-                  <Icon className="h-5 w-5" />
-                </span>
-                <h3 className="mt-4 text-base font-bold text-stone-900">{item.title}</h3>
-                <p className="mt-1.5 text-sm leading-6 text-stone-600 [word-break:keep-all]">
-                  {item.description}
-                </p>
-                <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-teal-700">
-                  자세히 보기
-                  <IconArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                </span>
-              </Link>
-            );
-          })}
+          <div className="mx-auto mt-6 max-w-3xl">
+            <HomeQuickCalc />
+          </div>
+
+          <p className="mt-4 text-center text-xs leading-5 text-stone-500 sm:text-[13px]">
+            <span className="mr-1 inline-flex rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-800">
+              2026년 기준 참고용
+            </span>
+            2027년 최종 고시 후 반영 예정 · 실제 금액은 공단 고시와 자격에 따라 달라질 수 있습니다.
+          </p>
         </div>
       </section>
 
       {/* 3단계 이용 흐름 */}
-      <section className="mx-auto w-full max-w-5xl px-4 pb-10 sm:px-6 sm:pb-14">
+      <section className="mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6 sm:pb-16">
         <div className="rounded-3xl border border-stone-200/80 bg-white p-5 shadow-sm shadow-stone-900/[0.03] sm:p-8">
           <p className="text-xs font-bold tracking-wider text-teal-700">이용 흐름</p>
           <h2 className="mt-1 text-xl font-bold tracking-tight text-stone-900 [word-break:keep-all] sm:text-2xl">
@@ -268,19 +278,13 @@ export default function Home() {
                   className="group relative flex flex-col rounded-2xl border border-stone-200/80 bg-[#FAF9F6] p-5 transition hover:border-teal-200 hover:bg-teal-50/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E]"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-sm font-extrabold tracking-[0.18em] text-teal-700">
-                      {item.step}
-                    </span>
+                    <span className="text-sm font-extrabold tracking-[0.18em] text-teal-700">{item.step}</span>
                     <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white text-teal-700 shadow-sm ring-1 ring-stone-200/70">
                       <Icon className="h-[18px] w-[18px]" />
                     </span>
                   </div>
-                  <h3 className="mt-3 text-base font-bold text-stone-900 [word-break:keep-all]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-1.5 flex-1 text-sm leading-6 text-stone-600 [word-break:keep-all]">
-                    {item.description}
-                  </p>
+                  <h3 className="mt-3 text-base font-bold text-stone-900 [word-break:keep-all]">{item.title}</h3>
+                  <p className="mt-1.5 flex-1 text-sm leading-6 text-stone-600 [word-break:keep-all]">{item.description}</p>
                   <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-teal-700">
                     {item.cta}
                     <IconArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -293,7 +297,7 @@ export default function Home() {
       </section>
 
       {/* 신뢰 포인트 배너 */}
-      <section aria-label="돌봄닥이 신뢰할 수 있는 이유" className="mx-auto w-full max-w-5xl px-4 pb-10 sm:px-6 sm:pb-14">
+      <section aria-label="돌봄닥이 신뢰할 수 있는 이유" className="mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6 sm:pb-16">
         <div className="relative overflow-hidden rounded-3xl bg-[#115E59] px-5 py-6 text-white sm:px-8 sm:py-8">
           <div
             aria-hidden="true"
@@ -321,13 +325,11 @@ export default function Home() {
       </section>
 
       {/* 자주 찾는 질문 */}
-      <section className="mx-auto w-full max-w-5xl px-4 pb-10 sm:px-6 sm:pb-14">
+      <section className="mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6 sm:pb-16">
         <div className="flex items-end justify-between gap-4">
           <div>
             <p className="text-xs font-bold tracking-wider text-teal-700">FAQ</p>
-            <h2 className="mt-1 text-xl font-bold tracking-tight text-stone-900 sm:text-2xl">
-              자주 찾는 질문
-            </h2>
+            <h2 className="mt-1 text-xl font-bold tracking-tight text-stone-900 sm:text-2xl">자주 찾는 질문</h2>
           </div>
           <Link
             href="/long-term-care/faq"
@@ -360,7 +362,7 @@ export default function Home() {
       </section>
 
       {/* 전자책 안내 */}
-      <section className="mx-auto w-full max-w-5xl px-4 pb-14 sm:px-6 sm:pb-20">
+      <section id="ebook-promo" className="mx-auto w-full max-w-6xl scroll-mt-24 px-4 pb-14 sm:px-6 sm:pb-20">
         <EbookPromo variant="teal" />
       </section>
     </main>
