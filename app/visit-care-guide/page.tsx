@@ -2,6 +2,7 @@ import Link from "next/link";
 import SiteHeader from "../components/site-header";
 import AdLayout, { MiddleAd, BottomAd } from "../components/ad-layout";
 import EbookPromo from "../components/ebook-promo";
+import GuideLinks from "../components/guide-links";
 import { pageSeo } from "@/lib/seo";
 
 export const metadata = pageSeo({ path: "/visit-care-guide" });
@@ -177,6 +178,10 @@ export default function VisitCareGuidePage() {
                 </Link>
               </div>
             </article>
+          </section>
+
+          <section className="mt-5">
+            <GuideLinks heading="함께 보면 좋은 실무 가이드" />
           </section>
 
           <section className="mt-5">

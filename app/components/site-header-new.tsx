@@ -3,7 +3,13 @@
 import Link from "next/link";
 import { useState } from "react";
 
-const navItems = [
+type NavItem = {
+  label: string;
+  href: string;
+  submenu: Array<{ label: string; href: string }>;
+};
+
+const navItems: NavItem[] = [
   {
     label: "장기요양",
     href: "/long-term-care",
@@ -90,7 +96,7 @@ const navItems = [
   },
 ];
 
-function NavDropdown({ item }: any) {
+function NavDropdown({ item }: { item: NavItem }) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -119,7 +125,7 @@ function NavDropdown({ item }: any) {
       </button>
 
       <div className="absolute top-full left-0 mt-1 hidden min-w-[180px] flex-col rounded-lg border border-slate-200 bg-white shadow-lg group-hover:flex">
-        {item.submenu.map((subitem: any, idx: number) => (
+        {item.submenu.map((subitem, idx: number) => (
           <Link
             key={subitem.label}
             href={subitem.href}
@@ -137,7 +143,7 @@ function NavDropdown({ item }: any) {
       <div className="hidden flex-col sm:hidden">
         {isOpen && (
           <div className="mt-2 flex flex-col rounded-lg border border-slate-200 bg-white shadow-lg">
-            {item.submenu.map((subitem: any, idx: number) => (
+            {item.submenu.map((subitem, idx: number) => (
               <Link
                 key={subitem.label}
                 href={subitem.href}
@@ -158,12 +164,12 @@ function NavDropdown({ item }: any) {
   );
 }
 
-function MobileNav({ items }: any) {
+function MobileNav({ items }: { items: NavItem[] }) {
   const [openMenu, setOpenMenu] = useState<string | null>(null);
 
   return (
     <nav className="flex flex-col gap-1 sm:hidden">
-      {items.map((item: any) => (
+      {items.map((item) => (
         <div key={item.label} className="border-b border-slate-100 last:border-b-0">
           <button
             onClick={() =>
@@ -190,7 +196,7 @@ function MobileNav({ items }: any) {
           </button>
           {openMenu === item.label && (
             <div className="flex flex-col bg-slate-50">
-              {item.submenu.map((subitem: any) => (
+              {item.submenu.map((subitem) => (
                 <Link
                   key={subitem.label}
                   href={subitem.href}

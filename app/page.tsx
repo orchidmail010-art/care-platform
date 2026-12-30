@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ComponentType, SVGProps } from "react";
 import SiteHeader from "./components/site-header";
 import EbookPromo from "./components/ebook-promo";
+import GuideLinks from "./components/guide-links";
 import HomeQuickCalc from "./components/home-quick-calc";
 import heroCare from "../public/hero-care.jpg";
 import {
@@ -358,6 +359,29 @@ export default function Home() {
               </p>
             </details>
           ))}
+        </div>
+      </section>
+
+      {/* 실무 가이드 */}
+      <section aria-labelledby="home-guides-title" className="mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6 sm:pb-16">
+        <div className="flex items-end justify-between gap-4">
+          <div>
+            <p className="text-xs font-bold tracking-wider text-teal-700">실무 가이드</p>
+            <h2 id="home-guides-title" className="mt-1 text-xl font-bold tracking-tight text-stone-900 [word-break:keep-all] sm:text-2xl">
+              현장에서 먼저 찾는 글
+            </h2>
+          </div>
+          <Link
+            href="/guides"
+            className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-[#0F766E] transition hover:text-[#115E59]"
+          >
+            전체 보기
+            <IconArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+
+        <div className="mt-5">
+          <GuideLinks showHeading={false} showAllLink={false} />
         </div>
       </section>
 
