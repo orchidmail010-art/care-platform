@@ -6,7 +6,7 @@ export const metadata = pageSeo({
   path: "/privacy",
   title: "개인정보처리방침 | 돌봄닥",
   description:
-    "돌봄닥의 개인정보처리방침입니다. 수집하는 정보의 최소화, 쿠키 및 Google AdSense 맞춤형 광고 안내와 해제 방법, 방문 통계 도구 미사용 여부를 안내합니다.",
+    "돌봄닥의 개인정보처리방침입니다. 수집하는 정보의 최소화, 쿠키 및 Google AdSense 맞춤형 광고 안내와 해제 방법, 방문자 수 집계 방식을 안내합니다.",
 });
 
 const EFFECTIVE_DATE = "2026년 12월 30일";
@@ -45,6 +45,10 @@ export default function PrivacyPage() {
               <li>접속 기록: IP 주소, 접속 일시, 방문 페이지, 브라우저 및 기기 정보</li>
               <li>쿠키 등 자동 저장 정보(아래 3항 참고)</li>
             </ul>
+            <p>
+              다만 사이트 하단에 표시되는 방문자 수 집계는 개인을 식별하지 않는 익명 누적·일일 숫자만 사용하며, IP 주소나 방문 기록은
+              저장하지 않습니다(아래 4항 참고).
+            </p>
           </div>
         </article>
 
@@ -108,11 +112,17 @@ export default function PrivacyPage() {
         </article>
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
-          <h2 className="text-lg font-bold text-slate-900 sm:text-xl">4. 방문 통계 도구 사용 여부</h2>
-          <p className="mt-3 text-sm leading-6 text-slate-700 sm:text-base">
-            사이트는 현재 Google Analytics 등 별도의 방문 통계·분석 도구를 사용하지 않습니다. 향후 도입할 경우 본 방침을 통해 먼저
-            안내하겠습니다.
-          </p>
+          <h2 className="text-lg font-bold text-slate-900 sm:text-xl">4. 방문 통계 및 방문자 수 집계</h2>
+          <div className="mt-3 space-y-3 text-sm leading-6 text-slate-700 sm:text-base">
+            <p>
+              사이트는 현재 Google Analytics 등 별도의 방문 통계·분석 도구를 사용하지 않습니다.
+            </p>
+            <p>
+              사이트 하단에 표시되는 방문자 수는 개인을 식별하지 않는 익명 누적 숫자와 일별 숫자만 집계합니다. 방문할 때마다 숫자만 1씩
+              늘려 셀 뿐, IP 주소·쿠키·브라우저 정보 같은 개인식별정보나 개별 방문 기록은 저장하지 않습니다.
+            </p>
+            <p>향후 다른 방문 통계·분석 도구를 도입할 경우 본 방침을 통해 먼저 안내하겠습니다.</p>
+          </div>
         </article>
 
         <article className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import VisitCounter from "./visit-counter";
 
 const calculatorLinks = [
   { label: "방문요양 계산기", href: "/visit-care-calculator" },
@@ -43,7 +44,10 @@ export default function SiteFooter() {
               </Link>
             ))}
           </nav>
-          <p>© 2026 돌봄닥. All rights reserved.</p>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <VisitCounter />
+            <p>© 2026 돌봄닥. All rights reserved.</p>
+          </div>
         </div>
       </div>
     </footer>
