@@ -107,9 +107,10 @@ export default function FamilyCareCalculatorPage() {
           </p>
           <p className="mt-3 text-xs leading-5 text-stone-500">
             <span className="mr-1 inline-flex rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-800">
-              2026년 기준 참고용
+              참고용 견적
             </span>
-            2027년 최종 고시 후 반영 예정 · 실제 금액은 공단 고시와 자격에 따라 달라질 수 있습니다.
+            방문요양 수가·월 한도액은 보건복지부 고시 제2026-310호(2027.1.1. 시행) 확정 기준이며, 가족요양 급여는 공단 인정 조건과
+            별도 기준에 따라 달라질 수 있습니다.
           </p>
         </div>
 

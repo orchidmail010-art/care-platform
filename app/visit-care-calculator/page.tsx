@@ -12,24 +12,27 @@ type CareGrade = "1등급" | "2등급" | "3등급" | "4등급" | "5등급" | "�
 type VisitDuration = "30분" | "60분" | "90분" | "120분" | "150분" | "180분" | "210분" | "240분";
 type CopayType = "일반" | "감경40%" | "감경60%";
 
+// 2027년 확정 기준 — 보건복지부 고시 제2026-310호(2026.12.31. 발령, 2027.1.1. 시행)
+// 제13조제1항 재가급여 월 한도액
 const gradeMonthlyLimits: Record<CareGrade, number> = {
-  "1등급": 2512900,
-  "2등급": 2331200,
-  "3등급": 1528200,
-  "4등급": 1409700,
-  "5등급": 1208900,
-  인지지원: 676320,
+  "1등급": 2891400,
+  "2등급": 2682300,
+  "3등급": 1586300,
+  "4등급": 1462000,
+  "5등급": 1254900,
+  인지지원: 700200,
 };
 
+// 같은 고시 제18조 방문요양급여 시간별 수가(가-1 ~ 가-8)
 const durationFees: Record<VisitDuration, number> = {
-  "30분": 17450,
-  "60분": 25320,
-  "90분": 34120,
-  "120분": 43430,
-  "150분": 50640,
-  "180분": 57020,
-  "210분": 63530,
-  "240분": 70080,
+  "30분": 18110,
+  "60분": 26280,
+  "90분": 35420,
+  "120분": 45080,
+  "150분": 52560,
+  "180분": 59190,
+  "210분": 65940,
+  "240분": 72740,
 };
 
 const copayRates: Record<CopayType, number> = {
@@ -90,10 +93,10 @@ export default function VisitCareCalculatorPage() {
             장기요양 등급별 월 한도액과 이용시간별 수가를 기준으로 예상 총 급여, 본인부담금, 공단 부담금을 확인할 수 있습니다.
           </p>
           <p className="mt-3 text-xs leading-5 text-stone-500">
-            <span className="mr-1 inline-flex rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-800">
-              2026년 기준 참고용
+            <span className="mr-1 inline-flex rounded-full border border-teal-200 bg-teal-50 px-2 py-0.5 text-[10px] font-semibold text-teal-800">
+              2027년 확정 기준
             </span>
-            2027년 최종 고시 후 반영 예정 · 실제 금액은 공단 고시와 자격에 따라 달라질 수 있습니다.
+            보건복지부 고시 제2026-310호(2027.1.1. 시행) 반영 · 실제 금액은 공단 고시와 자격에 따라 달라질 수 있습니다.
           </p>
         </div>
 
@@ -224,8 +227,9 @@ export default function VisitCareCalculatorPage() {
             <article className="rounded-2xl border border-stone-200/80 bg-[#FAF9F6] p-4">
               <h3 className="text-base font-semibold text-stone-900">이용시간별 수가 적용 기준</h3>
               <p className="mt-2 text-sm leading-6 text-stone-700">
-                방문요양 수가는 30분, 60분, 90분, 120분, 150분, 180분, 210분, 240분과 같이 이용시간 구간에 따라 다르게
-                적용됩니다. 선택한 이용시간 수가와 월 이용 횟수를 곱해 예상 총 급여를 계산합니다.
+                방문요양 수가는 보건복지부 고시 제2026-310호(2027.1.1. 시행) 제18조에 따라 30분, 60분, 90분, 120분, 150분, 180분,
+                210분, 240분과 같이 이용시간 구간에 따라 다르게 적용됩니다. 선택한 이용시간 수가와 월 이용 횟수를 곱해 예상 총 급여를
+                계산합니다.
               </p>
             </article>
 
