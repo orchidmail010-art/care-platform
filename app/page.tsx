@@ -253,10 +253,10 @@ export default function Home() {
           </div>
 
           <p className="mt-4 text-center text-xs leading-5 text-stone-500 sm:text-[13px]">
-            <span className="mr-1 inline-flex rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-800">
-              2026년 기준 참고용
+            <span className="mr-1 inline-flex rounded-full border border-teal-200 bg-teal-50 px-2 py-0.5 text-[10px] font-semibold text-teal-800">
+              2027년 확정 기준
             </span>
-            2027년 최종 고시 후 반영 예정 · 실제 금액은 공단 고시와 자격에 따라 달라질 수 있습니다.
+            보건복지부 고시 제2026-310호(2027.1.1. 시행) 반영 · 실제 금액은 공단 고시와 자격에 따라 달라질 수 있습니다.
           </p>
         </div>
       </section>

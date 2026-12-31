@@ -7,15 +7,15 @@ import { IconArrowRight } from "./home-icons";
 type CareGrade = "1등급" | "2등급" | "3등급" | "4등급" | "5등급" | "인지지원";
 type CopayOption = "일반 15%" | "감경 9%" | "감경 6%" | "수급자 0%";
 
-// 2026년(현행) 기준 — app/visit-care-calculator/page.tsx 와 완전히 동일한 수치를 사용한다.
-// 2027년 수가·월 한도액은 최종 고시 확정 후 반영 예정이다.
+// 2027년 확정 기준 — 보건복지부 고시 제2026-310호(2026.12.31. 발령, 2027.1.1. 시행).
+// app/visit-care-calculator/page.tsx 와 완전히 동일한 수치를 사용한다.
 const GRADE_MONTHLY_LIMITS: Record<CareGrade, number> = {
-  "1등급": 2512900,
-  "2등급": 2331200,
-  "3등급": 1528200,
-  "4등급": 1409700,
-  "5등급": 1208900,
-  인지지원: 676320,
+  "1등급": 2891400,
+  "2등급": 2682300,
+  "3등급": 1586300,
+  "4등급": 1462000,
+  "5등급": 1254900,
+  인지지원: 700200,
 };
 
 const COPAY_RATES: Record<CopayOption, number> = {
@@ -25,8 +25,8 @@ const COPAY_RATES: Record<CopayOption, number> = {
   "수급자 0%": 0,
 };
 
-// 예시: 방문요양 60분 수가 · 주 5일(월 20회)
-const VISIT_60MIN_FEE = 25320;
+// 예시: 방문요양 60분 수가(제18조 가-2) · 주 5일(월 20회)
+const VISIT_60MIN_FEE = 26280;
 const EXAMPLE_MONTHLY_COUNT = 20;
 
 const GRADE_OPTIONS = Object.keys(GRADE_MONTHLY_LIMITS) as CareGrade[];
@@ -191,10 +191,10 @@ export default function HomeQuickCalc() {
         </Link>
 
         <p className="mt-3 flex flex-wrap items-center gap-1.5 text-[11px] leading-4 text-stone-500 sm:text-xs">
-          <span className="inline-flex shrink-0 rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-800">
-            2026년 기준 참고용
+          <span className="inline-flex shrink-0 rounded-full border border-teal-200 bg-teal-50 px-2 py-0.5 text-[10px] font-semibold text-teal-800">
+            2027년 확정 기준
           </span>
-          <span>2027년 최종 고시 후 반영 예정 · 실제 금액은 공단 고시와 자격에 따라 달라질 수 있습니다.</span>
+          <span>보건복지부 고시 제2026-310호(2027.1.1. 시행) 반영 · 실제 금액은 공단 고시와 자격에 따라 달라질 수 있습니다.</span>
         </p>
       </div>
     </section>

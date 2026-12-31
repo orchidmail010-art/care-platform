@@ -59,7 +59,7 @@ const navItems: NavItem[] = [
     href: "/guides",
     submenu: [
       { label: "실무 가이드 전체", href: "/guides", note: "2027 기준 현장 가이드 모음" },
-      { label: "2027 수가·월 한도액 의결안", href: "/guides/2027-ltc-preview", note: "최종 고시 전 미리보기" },
+      { label: "2027 수가·월 한도액 확정", href: "/guides/2027-ltc-preview", note: "고시 제2026-310호 반영" },
       { label: "평가·환수 체크리스트", href: "/guides/visiting-care-audit-checklist", note: "방문요양 실무 점검" },
       { label: "욕구사정·총평 3줄 공식", href: "/guides/care-needs-assessment-tips", note: "서류 작성 팁" },
       {
