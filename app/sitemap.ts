@@ -29,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/family-care-guide/salary",
     "/grade-check",
     "/guides",
+    "/guides/2027-copayment-guide",
     "/guides/2027-ltc-preview",
     "/guides/care-needs-assessment-tips",
     "/guides/visiting-care-audit-checklist",
